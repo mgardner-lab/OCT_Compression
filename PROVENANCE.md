@@ -8,6 +8,4 @@ The Python implementation independently reconstructs the recorded MATLAB endpoin
 
 The primary and additional codec bootstrap streams were recovered from their respective recorded analyses. Both are included because they reproduce different historical analyses. An independent regression test verifies their identities and prevents substitution of one stream for the other.
 
-Implementation and packaging used AI-assisted development. Numerical checks, source comparisons, and executed validation are recorded separately from manuscript authorship and institutional declarations. Journal disclosure should describe the actual development and writing assistance, including the tools, dates, and author review, as required by the journal.
-
 No new diagnostic network was trained, no real study image was re-encoded or scored, and no fresh Grad-CAM map was calculated to assemble this release. The included training and image-inference commands are explicit separate stages.
