@@ -1,0 +1,13 @@
+{
+  "state": "passed",
+  "date": "2026-12-07",
+  "scope": "All12 tests in a copied package with spaces from unrelated cwd, with simulated local .venv and checkpoint directory symlinks and a local user configuration containing absolute home paths. No actual user data or model accessed.",
+  "tests_run": 12,
+  "return_code": 0,
+  "python": "3.11.16",
+  "elapsed_seconds": 1.308,
+  "new_inference": false,
+  "new_training": false,
+  "matlab_executed": false,
+  "test_log": "test_active_files_have_no_private_home_paths (test_portability.PackagePortability.test_active_files_have_no_private_home_paths) ... ok\ntest_array_inputs_load_without_pickle (test_portability.PackagePortability.test_array_inputs_load_without_pickle) ... ok\ntest_fixed_fit_and_task_registry (test_portability.PackagePortability.test_fixed_fit_and_task_registry) ... ok\ntest_locked_partitions_are_disjoint (test_portability.PackagePortability.test_locked_partitions_are_disjoint) ... ok\ntest_no_symlinks (test_portability.PackagePortability.test_no_symlinks) ... ok\ntest_primary_and_additional_bootstrap_streams (test_portability.PackagePortability.test_primary_and_additional_bootstrap_streams) ... ok\ntest_python_help_after_relocation (test_portability.PackagePortability.test_python_help_after_relocation) ... ok\ntest_q20_switching_and_accuracy_intervals_from_scores (test_portability.PackagePortability.test_q20_switching_and_accuracy_intervals_from_scores)\nRebuild the forest-plot endpoints without using the analysis module. ... ok\ntest_auc_ties_and_multiplicities (test_statistics.NumericalTests.test_auc_ties_and_multiplicities) ... ok\ntest_cancelling_errors_and_wrong_to_wrong (test_statistics.NumericalTests.test_cancelling_errors_and_wrong_to_wrong) ... ok\ntest_frozen_binary_threshold (test_statistics.NumericalTests.test_frozen_binary_threshold) ... ok\ntest_interpolation_does_not_extrapolate (test_statistics.NumericalTests.test_interpolation_does_not_extrapolate) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.653s\n\nOK\n"
+}

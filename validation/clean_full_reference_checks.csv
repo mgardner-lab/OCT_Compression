@@ -1,0 +1,10 @@
+Table,Column,Rows,MaxAbsoluteDifference,Passed
+summary_ci.csv.gz,Estimate,83664,1.0125233984581428e-13,True
+summary_ci.csv.gz,Lower,83664,2.6645352591003757e-14,True
+summary_ci.csv.gz,Upper,83664,3.552713678800501e-14,True
+truth_specific_ci.csv.gz,Estimate,53424,5.329070518200751e-15,True
+truth_specific_ci.csv.gz,Lower,53424,5.329070518200751e-15,True
+truth_specific_ci.csv.gz,Upper,53424,5.329070518200751e-15,True
+direction_cluster_ci.csv.gz,Estimate,40768,3.410605131648481e-13,True
+direction_cluster_ci.csv.gz,Lower,40768,3.410605131648481e-13,True
+direction_cluster_ci.csv.gz,Upper,40768,3.979039320256561e-13,True

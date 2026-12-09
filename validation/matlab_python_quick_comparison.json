@@ -1,0 +1,75 @@
+{
+  "State": "passed",
+  "MATLAB": "R2026a Update 4",
+  "Mode": "quick",
+  "BootstrapDraws": 100,
+  "Entries": 48,
+  "Checks": [
+    {
+      "Table": "summary_ci.csv",
+      "Column": "Estimate",
+      "Rows": 16128,
+      "MaxAbsoluteDifference": 4.884981308350689e-15,
+      "Passed": true
+    },
+    {
+      "Table": "summary_ci.csv",
+      "Column": "Lower",
+      "Rows": 16128,
+      "MaxAbsoluteDifference": 4.6629367034256575e-15,
+      "Passed": true
+    },
+    {
+      "Table": "summary_ci.csv",
+      "Column": "Upper",
+      "Rows": 16128,
+      "MaxAbsoluteDifference": 5.329070518200751e-15,
+      "Passed": true
+    },
+    {
+      "Table": "truth_specific_ci.csv",
+      "Column": "Estimate",
+      "Rows": 53424,
+      "MaxAbsoluteDifference": 5.329070518200751e-15,
+      "Passed": true
+    },
+    {
+      "Table": "truth_specific_ci.csv",
+      "Column": "Lower",
+      "Rows": 53424,
+      "MaxAbsoluteDifference": 5.329070518200751e-15,
+      "Passed": true
+    },
+    {
+      "Table": "truth_specific_ci.csv",
+      "Column": "Upper",
+      "Rows": 53424,
+      "MaxAbsoluteDifference": 5.329070518200751e-15,
+      "Passed": true
+    },
+    {
+      "Table": "direction_cluster_ci.csv",
+      "Column": "Estimate",
+      "Rows": 40768,
+      "MaxAbsoluteDifference": 3.694822225952521e-13,
+      "Passed": true
+    },
+    {
+      "Table": "direction_cluster_ci.csv",
+      "Column": "Lower",
+      "Rows": 40768,
+      "MaxAbsoluteDifference": 3.410605131648481e-13,
+      "Passed": true
+    },
+    {
+      "Table": "direction_cluster_ci.csv",
+      "Column": "Upper",
+      "Rows": 40768,
+      "MaxAbsoluteDifference": 3.979039320256561e-13,
+      "Passed": true
+    }
+  ],
+  "NewTraining": false,
+  "NewImageInference": false,
+  "NewEncoding": false
+}

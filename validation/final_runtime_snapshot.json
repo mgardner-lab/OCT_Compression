@@ -1,0 +1,883 @@
+{
+  "State": "passed",
+  "RuntimeAndDataFilesMatchedToCleanTest": 219,
+  "CodeAndDataUnchangedAfterCleanFullRun": true,
+  "Files": [
+    {
+      "File": "data/bootstrap_draws.mat",
+      "SHA256": "0155e96590c7b79e19dfac3c87ac6ebf5e0f841bdfb6b82298a17fa41e0126b2"
+    },
+    {
+      "File": "data/bootstrap_draws.npz",
+      "SHA256": "f4f0ea98a6a73d4b1c1d3840bb0c5c8a7ab7e003bae3031959dbeeb3edbb51fc"
+    },
+    {
+      "File": "data/codec_bootstrap_draws.npz",
+      "SHA256": "3829cefb0947ee4dd6876780476ced4c768c38b24af7d91eb9ce86991831372d"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/a_octdl_reference.png",
+      "SHA256": "cf33121e884de5c9eaceafb032fe11fff7d4ff35caef4a92e74ba161ce42ac3f"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/b_octdl_jpeg_q20.png",
+      "SHA256": "63f1714feb0420bc799d7409196412bc6cb50ea53011125579d9ec01c17161d6"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/c_octdl_jpeg_q5.png",
+      "SHA256": "fafe469ebe4f5b2f5c80a93172f3efe263e7f196121ca0247173840756f9ac2e"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/d_kermany_reference.png",
+      "SHA256": "b4b6fc6bce4772225c603b322dacd7711ac53719396344eac8a7a6255f130116"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/e_kermany_jpeg_q20.png",
+      "SHA256": "5a1f9814a6bebc874062df1990a5fbd49af34f7b437d93f3b61f3a444bcc7115"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/f_kermany_jpeg_q5.png",
+      "SHA256": "cc1c4bdff54d7b9b2ca90ae8ce1354a33392d6a4520e79b8388af54c3d9475d9"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/g_olives_reference.png",
+      "SHA256": "6f45a3b74a1ff442b9299076751611611e31e9038c63aa98319beab07a3478da"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/h_olives_jpeg_q20.png",
+      "SHA256": "32e2a17c20e212abf046e395d1035525b8ebda8a05ba3e516270891bdd7fe530"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/i_olives_jpeg_q5.png",
+      "SHA256": "44f48d2c1e92a229c3d1b77f39bb30c1c2c37ea276d62fc9f919e54672d901f4"
+    },
+    {
+      "File": "data/figure_inputs/compression_examples/panel_manifest.csv",
+      "SHA256": "b05851b7734e679c6bd867f273856d1c5cc029db48ae083574657d4cdd545032"
+    },
+    {
+      "File": "data/figure_inputs/figure2_3.csv",
+      "SHA256": "e7aeb56bb0053a4cdf5e7b6c4a05b5979891e14aee5ee72e84617472e7a671b9"
+    },
+    {
+      "File": "data/figure_inputs/figure4.csv",
+      "SHA256": "50d465e507512e8514f933c3f7f7ab24c78d39346ae3487bd429e9854927390e"
+    },
+    {
+      "File": "data/figure_inputs/figure6_q20.csv",
+      "SHA256": "b297023107b0ce1e5ce24bcb325d96205e8c70eaf9fcca4f7c09592b4e50bd0c"
+    },
+    {
+      "File": "data/figure_inputs/figure7_directions.csv",
+      "SHA256": "c98c8f3a294a0338fa12e2d7f208afdf38f1fd769a32884f2bbaee98128b00dd"
+    },
+    {
+      "File": "data/figure_inputs/figure9_curve_ci.csv",
+      "SHA256": "d66351221e48fb837fbc3157e046817dc010e983308b85943aeddd5ddf543c16"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A01_olives_switcher_reference_oct.png",
+      "SHA256": "63c3d87c6f4b4804418fca8d70813bbc9db17a4722293dcfaf6cd880945ce838"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A02_olives_switcher_jpeg_q20_oct.png",
+      "SHA256": "d2e481168bea42bb0518bb0f2e53f44af5eee162c495746c5896e7fdbcd11239"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A03_olives_control_reference_oct.png",
+      "SHA256": "485e559d62b0224cabb3741178ab874d4c9c2a9712d84b6e33f4facaa65918a5"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A04_olives_control_jpeg_q20_oct.png",
+      "SHA256": "9899a3cfb9fbb35df9b0b9e3b345ac630fe73ba205200df75a08642126aa3b42"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A05_olives_switcher_reference_cam_present.png",
+      "SHA256": "1df242b0cf86e955f8981672755c7836a88532587cfbdc22b2a0b53eab026e4a"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A06_olives_switcher_jpeg_q20_cam_present.png",
+      "SHA256": "480beab67732c19a8cc7aed5733b0c32fdf6fdbeab7e096beb7d36c4e9c35138"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A07_olives_control_reference_cam_present.png",
+      "SHA256": "db3126a8c5f88f017e99ba831e4223ff2187a294997199aaae9e5fd993ac7a4b"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/A08_olives_control_jpeg_q20_cam_present.png",
+      "SHA256": "eaa996d96fb2533ee03e5db854d19dcf3facc2d93818eff2b7a1896bd7a1875b"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B01_kermany_switcher_reference_oct.png",
+      "SHA256": "1ec7b71dafccd52e1aa0b53f641a5b05f5695336f3b476dd807c6133a04c4a7f"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B02_kermany_switcher_jpeg_q20_oct.png",
+      "SHA256": "e4662d4e51978c938138bd5c14b48dec163b2c81f016916075fa5ac6957a36de"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B03_kermany_control_reference_oct.png",
+      "SHA256": "043b070dbdc00f0d6379329fc0c9e7bf328070eb725f40679f15c8785393a17b"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B04_kermany_control_jpeg_q20_oct.png",
+      "SHA256": "356035c07ca7215aab030375a95f229fe97814030de62fd140bb1d56bde710cd"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B05_kermany_switcher_reference_cam_dme.png",
+      "SHA256": "4cbc6098ddbf638f83ee39919b3e9bb0187a6c15edc7d7a06e53e7e4da762282"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B06_kermany_switcher_jpeg_q20_cam_dme.png",
+      "SHA256": "0d9ccc95f41702d56bef9944b7e404d2b14f10143456541b83e8ab937080bc58"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B07_kermany_control_reference_cam_dme.png",
+      "SHA256": "ad0651e6fe746007b755bd28d1234479904d8fe6da3b181f1262bc67c85e6408"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B08_kermany_control_jpeg_q20_cam_dme.png",
+      "SHA256": "4faae28bdfebdd33862f766e9150fddb67fca4292b7a5ac3207993c18abcc6de"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B09_kermany_switcher_reference_cam_cnv.png",
+      "SHA256": "897064b9c0e976b66d06011e86090bb9b1f65f950daa9f648b7ccbbc9cbfad65"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B10_kermany_switcher_jpeg_q20_cam_cnv.png",
+      "SHA256": "6cbfd105b115e4d69b3216e47ab1ff988db48f9d563e2438aa1d4f99452203c4"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B11_kermany_control_reference_cam_cnv.png",
+      "SHA256": "ad5e31b5cf3aae0ce2846ced6390ab48467b84d256e9015e31a5d93cc9457f54"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/B12_kermany_control_jpeg_q20_cam_cnv.png",
+      "SHA256": "a647a1bcaf6702c3beb1b27307c72c0f0a20b9a501ecb65018c570b469fcb13d"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/panel_manifest.csv",
+      "SHA256": "2e611e382ca7f66089a98f1ecf5a32cfcc59392c0a788fb710cd88bf34853be3"
+    },
+    {
+      "File": "data/figure_inputs/gradcam_examples/relative_activation_colorbar.png",
+      "SHA256": "40fdd09c64230b4acf9d9fb1aecaf09126be89dce9c613ad9d1aaf2aae7ecb2c"
+    },
+    {
+      "File": "data/partitions/kermany.csv",
+      "SHA256": "59859c581929ee6cae7dfb849715d6f493e5b1217c3abc9ea53647c84c1a22ca"
+    },
+    {
+      "File": "data/partitions/kermany_exclusions.csv",
+      "SHA256": "a84c40c6dafb4e7def35fd9df59c23342ee99c89ba4cad6081bcf46dfb3c99d5"
+    },
+    {
+      "File": "data/partitions/octdl.csv",
+      "SHA256": "bf4067d4d00e03bae35dbbf7651664a0b16261c7f56cc8454939c94f09772226"
+    },
+    {
+      "File": "data/partitions/olives.csv",
+      "SHA256": "cd10d7b1a90d37fa0e107ac4dc4ed4edd02f1bc4072936feaeae8ffd31d1ad7e"
+    },
+    {
+      "File": "data/score_registry.csv",
+      "SHA256": "7b6bbd49e1cb021e19d4289d2afd13bb99b11032e5cce1beb734c64b15142325"
+    },
+    {
+      "File": "data/scores/entry_001.mat",
+      "SHA256": "fe15a9022e3ae2930a2064f0d7ca28f10639a90bbf80a9e1aba1744da2794c32"
+    },
+    {
+      "File": "data/scores/entry_001.npz",
+      "SHA256": "6dcf221ed24ccde25f7d577c198530e62e8f01669cc75e15f52e8d4eba5dad2d"
+    },
+    {
+      "File": "data/scores/entry_002.mat",
+      "SHA256": "b9151c981be9d3c28d2c7f051f7afd8517395b06f78857b18288f9fc5f6a757a"
+    },
+    {
+      "File": "data/scores/entry_002.npz",
+      "SHA256": "7a441b56754700ad4c81225318bc8c5dcb92b6a168ae7c10d6671f10037f7a9d"
+    },
+    {
+      "File": "data/scores/entry_003.mat",
+      "SHA256": "e881eb9e00a83953c88af5cd6703cd7de04c60cd02787a634c50bd309dc739fe"
+    },
+    {
+      "File": "data/scores/entry_003.npz",
+      "SHA256": "a04735134412dd462eb7a4631e9cbe9eaa8c1a76e8e6c5ecf8889d7d7bba815f"
+    },
+    {
+      "File": "data/scores/entry_004.mat",
+      "SHA256": "749d1dfe3ad42328bb0554bbc635843c095864f41ac6592ad50318972473102c"
+    },
+    {
+      "File": "data/scores/entry_004.npz",
+      "SHA256": "77984677678c43569a120b902547a37389fcb66569ee78b6e82f5e33b08ce9ad"
+    },
+    {
+      "File": "data/scores/entry_005.mat",
+      "SHA256": "19ff0ec2aa348e25285d3192cf46dff1963b172025e6e68ea3a5c1b0bcdf12f9"
+    },
+    {
+      "File": "data/scores/entry_005.npz",
+      "SHA256": "b0ed8d79430f2076379d0ebdd896db7584ad42f58da82e0bc300742b7ddcfe47"
+    },
+    {
+      "File": "data/scores/entry_006.mat",
+      "SHA256": "f61168eba61f8e3faf970179498456f0e6e4bde1b9bc4205377d2e878a7097d7"
+    },
+    {
+      "File": "data/scores/entry_006.npz",
+      "SHA256": "92afbb66d425ebc4d363bde94fef9b30f67eb6f377f4506ea9d6596ac996ba66"
+    },
+    {
+      "File": "data/scores/entry_007.mat",
+      "SHA256": "1eaec8f3b10a1ec75d4b59b668d1ff21f889721b69fe5a296d3bf7f1971c192b"
+    },
+    {
+      "File": "data/scores/entry_007.npz",
+      "SHA256": "117045d124088c0e36c1b2b075e7cf07652e0ef72e7421ede12a1beff994fbc5"
+    },
+    {
+      "File": "data/scores/entry_008.mat",
+      "SHA256": "6718ebff5a7f63eef8bc1fb33518311a8fcdb78e1c4f5968935a339f4905361a"
+    },
+    {
+      "File": "data/scores/entry_008.npz",
+      "SHA256": "e654af06d8796971cd7a5f57fb1523020dc6a8e51dfd661d6ceecd61afc92d9c"
+    },
+    {
+      "File": "data/scores/entry_009.mat",
+      "SHA256": "4e7ceb7a8df7fa1b1bdd75c17b7f0e75a71906fe934a7846b77422a6857c775f"
+    },
+    {
+      "File": "data/scores/entry_009.npz",
+      "SHA256": "e72452051c08747588da46bc8a7ac7c80bd4a99171ade8b872a97e47930060d2"
+    },
+    {
+      "File": "data/scores/entry_010.mat",
+      "SHA256": "3b02c75a47cc469a2592082de574b4830c1b8093cf0f4f7fbc913ce0b0d6f401"
+    },
+    {
+      "File": "data/scores/entry_010.npz",
+      "SHA256": "1f554872cdd83663c013269b1ff2a48773e09e7b55e1ef40d239380078a1992e"
+    },
+    {
+      "File": "data/scores/entry_011.mat",
+      "SHA256": "0a9f1aadea6086c48f536625e04070c0fe982321597f1b94a5b585456b17c340"
+    },
+    {
+      "File": "data/scores/entry_011.npz",
+      "SHA256": "9df94822d0b06599a27e5be83a9967f582287075dde741c3a89ef3b9270c6668"
+    },
+    {
+      "File": "data/scores/entry_012.mat",
+      "SHA256": "707656be96d9dc0a0f4fc1ba7bcc0555eba1fa796673285565d36b20132a3f8a"
+    },
+    {
+      "File": "data/scores/entry_012.npz",
+      "SHA256": "1b98019df3f166f8220b59505c631737840aa9c853d3a42c50f97c59cdf72420"
+    },
+    {
+      "File": "data/scores/entry_013.mat",
+      "SHA256": "21673162e68aaa1159a824c8759a50fd65dd34c5e319010bac01c822972cc48e"
+    },
+    {
+      "File": "data/scores/entry_013.npz",
+      "SHA256": "c49bd0c1b91fb63d6a594a0d7c809d69d7a32f118708d71a2de657848c3ba44b"
+    },
+    {
+      "File": "data/scores/entry_014.mat",
+      "SHA256": "e7309dfc755805129b8bf432a1869d3e545f2c77f002b3f22ff987e5f8eafa1a"
+    },
+    {
+      "File": "data/scores/entry_014.npz",
+      "SHA256": "53e68a1da962d04308dfb6790d4f7c0edd49f0108b13d35f906f68e89ae67ca0"
+    },
+    {
+      "File": "data/scores/entry_015.mat",
+      "SHA256": "f18afdd5706d73b10b5689a12f78e4f5187a1655e7340a894f821b532722b79b"
+    },
+    {
+      "File": "data/scores/entry_015.npz",
+      "SHA256": "dc4e9a6e924c48174c4facabb921b0f34fcecd479993fbbc369201a91e381218"
+    },
+    {
+      "File": "data/scores/entry_016.mat",
+      "SHA256": "5881a48c9886ecd677aaf32fa791f5ae06025ead20639577510283e436a8906d"
+    },
+    {
+      "File": "data/scores/entry_016.npz",
+      "SHA256": "8d0c7892a39b8832666d6bd206c211d36a199f213b1cc49dbac9ac2950db5769"
+    },
+    {
+      "File": "data/scores/entry_017.mat",
+      "SHA256": "693736d73a78b9586fb52c66d453d095862575936abb6ddde1d09679049796d2"
+    },
+    {
+      "File": "data/scores/entry_017.npz",
+      "SHA256": "4676fd9a430d9e2692d6e94e222c660d9506a8d8fa2bed1b0d418d6dcaade394"
+    },
+    {
+      "File": "data/scores/entry_018.mat",
+      "SHA256": "376289e8cd02570ee2faf0eee98ff162e2e2fada7d7e19b10dac09df4f9929d6"
+    },
+    {
+      "File": "data/scores/entry_018.npz",
+      "SHA256": "901a8119a6504a590bcc9ecb5f03030c2e2db765acba2cb8011582250031a2ab"
+    },
+    {
+      "File": "data/scores/entry_019.mat",
+      "SHA256": "15023e293d5e4705140a78c9d4825790663fef5e584953573dbf5610aa4be1f2"
+    },
+    {
+      "File": "data/scores/entry_019.npz",
+      "SHA256": "f045f8ebaba0329736bb0fc6ceb3d03645d779deada8abae68e0b72170904ed2"
+    },
+    {
+      "File": "data/scores/entry_020.mat",
+      "SHA256": "6032a7fc522d8479f34d3fa90f37324b4e0a9b33435ccb560ba6fbf5a3f9dd9e"
+    },
+    {
+      "File": "data/scores/entry_020.npz",
+      "SHA256": "443008cec1c199b13c23c8bd40121566cdcc2f20df88ab60db2cee8d2dd78aad"
+    },
+    {
+      "File": "data/scores/entry_021.mat",
+      "SHA256": "712827d80b5bb4ce49f45f7a4e47d8e5c56cccd02f86fbc3272f9664a63cee32"
+    },
+    {
+      "File": "data/scores/entry_021.npz",
+      "SHA256": "49329d12210848cda1768b3bc1f3abef409dffe992b5cccc29cc385c19a7691f"
+    },
+    {
+      "File": "data/scores/entry_022.mat",
+      "SHA256": "a0196438939c58e328cc93f75d86435269c70d6b11479f0cda95c4ed32d54bc8"
+    },
+    {
+      "File": "data/scores/entry_022.npz",
+      "SHA256": "0dde1925cc90ae03a225ac05bf85ac5768a69a74fb7c8e72704b6cdec0b0ee6a"
+    },
+    {
+      "File": "data/scores/entry_023.mat",
+      "SHA256": "2f1afcc3ee54c32db4f3e2c89bc2e05b82f26bf9e03ae662fcf95b9e68fe3b8f"
+    },
+    {
+      "File": "data/scores/entry_023.npz",
+      "SHA256": "0ab2742630b0afacf68b48d330aa2f35edf59366614d8599afa5177319d8684c"
+    },
+    {
+      "File": "data/scores/entry_024.mat",
+      "SHA256": "2a74a82595b78f3386e6c27e4a2758ca34515b2bc7c7f9a2e1999a15ecb7fe2a"
+    },
+    {
+      "File": "data/scores/entry_024.npz",
+      "SHA256": "9d0ef11f9b18594dddd3f412e4bf335a182804d6e5dfe9a109a3071e889d3fa9"
+    },
+    {
+      "File": "data/scores/entry_025.mat",
+      "SHA256": "72b3c9ca0da92ce8a3436771c3987e715c8c8052889d6a775ec89658293d346e"
+    },
+    {
+      "File": "data/scores/entry_025.npz",
+      "SHA256": "06ea299aa93be504ce84b4de74fd01742e6bc54dc348943d09a18c81311a5fa6"
+    },
+    {
+      "File": "data/scores/entry_026.mat",
+      "SHA256": "301164b693ffdc3eaf9ceb8ee4c22942554aed6c7c6160c375ac78d96c876d33"
+    },
+    {
+      "File": "data/scores/entry_026.npz",
+      "SHA256": "2850250a23073e7477eb2b850a4b67309db65bb413aff39ec03023f2fdc16a7f"
+    },
+    {
+      "File": "data/scores/entry_027.mat",
+      "SHA256": "f0cd2b92c46a31d29ec40e4c6a20466837f4befd31b743748d00d8735c9f822b"
+    },
+    {
+      "File": "data/scores/entry_027.npz",
+      "SHA256": "31c5ecb9d5eea0d10782254aa853dbf2034401fe49a698637186a18d723b64cf"
+    },
+    {
+      "File": "data/scores/entry_028.mat",
+      "SHA256": "9cadcbbd4db35e85f21b4c2cfe333481c298a55830db480123c326ad75baeb55"
+    },
+    {
+      "File": "data/scores/entry_028.npz",
+      "SHA256": "b85ac0f12017ca4432f15c765e257aefbcc1ce2cad5f039b32ddcbea372810d4"
+    },
+    {
+      "File": "data/scores/entry_029.mat",
+      "SHA256": "b82b1cacfb59830d645bbdc6e00944ba408cb9854d5b58152c6ea4f5723b0edb"
+    },
+    {
+      "File": "data/scores/entry_029.npz",
+      "SHA256": "dd9c5507cfd18937937d9c8b7fa3ed067967165a06f5650f02040d4fabd86bb1"
+    },
+    {
+      "File": "data/scores/entry_030.mat",
+      "SHA256": "b3fa986d0660297d8f2a789d1092d3e30ded495175fe44fa0fa986341e512bd6"
+    },
+    {
+      "File": "data/scores/entry_030.npz",
+      "SHA256": "fc332b21548feb33742451635a0216cb5daa9a0fa7426dbcdb3682aefab865b3"
+    },
+    {
+      "File": "data/scores/entry_031.mat",
+      "SHA256": "9d37540f7b602b7beedb722ea35fec14002ae80cc5cdbccc1257dfa9db100709"
+    },
+    {
+      "File": "data/scores/entry_031.npz",
+      "SHA256": "85b9c3fb89b203115da513a2b03a6920f5a00749f482dd5ae7c5aac53d79164f"
+    },
+    {
+      "File": "data/scores/entry_032.mat",
+      "SHA256": "c3b8e03deed76a0dcb64231b1303b3ec2ec147a4ac45cb2e70efd6f5ef1cb6e9"
+    },
+    {
+      "File": "data/scores/entry_032.npz",
+      "SHA256": "8a1c7b8bd5072f9c0d2b63ea9d7932511c471d316e9d2614efe478fbbefc818a"
+    },
+    {
+      "File": "data/scores/entry_033.mat",
+      "SHA256": "d7108f92aeecf62e3386b581e73aad231705254e16af61370f993956537564a7"
+    },
+    {
+      "File": "data/scores/entry_033.npz",
+      "SHA256": "cc1b276c5cb73ff6e86cc28d52bc2227d2ed1dbe23d6ab7796bdd76a8f1f296a"
+    },
+    {
+      "File": "data/scores/entry_034.mat",
+      "SHA256": "dac5e66f836ae12703658ad896385e58c2fc9f653c5b54a91145bd0b81b5705e"
+    },
+    {
+      "File": "data/scores/entry_034.npz",
+      "SHA256": "530715322ae2172b081296f415d9866ce3aa63607ad7fc9b07072adeeaf073e6"
+    },
+    {
+      "File": "data/scores/entry_035.mat",
+      "SHA256": "0f9f30d8789844e2fee7bc41106be51422872568a81e9bb68c945dd5b7d86e6e"
+    },
+    {
+      "File": "data/scores/entry_035.npz",
+      "SHA256": "19cdd8a565b4a678ef813d87e32a0b616667373fda831a046dacb7de03f3fd5d"
+    },
+    {
+      "File": "data/scores/entry_036.mat",
+      "SHA256": "4e2859e7d29eb82add6b14386ed15195cd92ad0a1393a220e12aacf24383c2c4"
+    },
+    {
+      "File": "data/scores/entry_036.npz",
+      "SHA256": "49694a8305bbb204fa7c9f3d25daa7bb87166ffdf765612f8dee7ccc53450a09"
+    },
+    {
+      "File": "data/scores/entry_037.mat",
+      "SHA256": "1987642644ffae37ae6dee93f6220fd7690149838f1ee1a4511dd84af3570a69"
+    },
+    {
+      "File": "data/scores/entry_037.npz",
+      "SHA256": "2661237c066f009f0f02a106883a81bf8e1b61eb96941caa805e2e2c33e8bb79"
+    },
+    {
+      "File": "data/scores/entry_038.mat",
+      "SHA256": "131b1fa12ab310d4d0f03e33368feda55b8d174e8614805aff7a7c8cbe2d992f"
+    },
+    {
+      "File": "data/scores/entry_038.npz",
+      "SHA256": "4ab8b8547b3b5db7a6314e1915324a7d0b34975e371f9908d20308c2f0f5b3b7"
+    },
+    {
+      "File": "data/scores/entry_039.mat",
+      "SHA256": "0ccbe8906d7bacecb6cfc9736099fcdfa3cc5c549a904cb50b8a8d961f0d597a"
+    },
+    {
+      "File": "data/scores/entry_039.npz",
+      "SHA256": "9855fe0b04651ebe1d67bd3166d1f8d725cb5c17e1654a9c6c61e5b7abb81aca"
+    },
+    {
+      "File": "data/scores/entry_040.mat",
+      "SHA256": "b7dd0c7a56a25cada7c030e044d090032d750ff05098749cb098bfac53172b73"
+    },
+    {
+      "File": "data/scores/entry_040.npz",
+      "SHA256": "e9bcae3d6e9a16cd7ee8e0101484f71316f1f238aeafab4aa7019905fa4bcb91"
+    },
+    {
+      "File": "data/scores/entry_041.mat",
+      "SHA256": "fa511a139b65042f30de0ca68cd18f090f7373c7c20664486ca6bc338b631271"
+    },
+    {
+      "File": "data/scores/entry_041.npz",
+      "SHA256": "5839c43400370821362081d8112134a07fa92185c3cd9060aa2fc6919dcc199d"
+    },
+    {
+      "File": "data/scores/entry_042.mat",
+      "SHA256": "3aeeeafa4e616b32ca4b6c7907662dae2c00f0a1495d594bbabd2ee25ac883ba"
+    },
+    {
+      "File": "data/scores/entry_042.npz",
+      "SHA256": "28ffb2f46ba0b4dd9fc4ca60448ae9bd28ca14d03616260225d06a17ab1e3462"
+    },
+    {
+      "File": "data/scores/entry_043.mat",
+      "SHA256": "35e038456fccbceee94019a2edc734eb0a7c775502e073d28ac5100d4b82b726"
+    },
+    {
+      "File": "data/scores/entry_043.npz",
+      "SHA256": "48444bf8334d204a3460a73975952bc9a58e92a63ad03a2fae5dcdd1ad646890"
+    },
+    {
+      "File": "data/scores/entry_044.mat",
+      "SHA256": "aa9ebef4b3a129439110ba9fdb2e1e0fa083e0ded39ca12c67176be0b5e70077"
+    },
+    {
+      "File": "data/scores/entry_044.npz",
+      "SHA256": "6341aa81fa74aa8f3ad04afc4266e196baa1dcb5628a5e9c4298ffb4f258985c"
+    },
+    {
+      "File": "data/scores/entry_045.mat",
+      "SHA256": "d27c42d1ba22b01958b8e99a8c013622ac483f8bc79e072cd2b01d2746c3a840"
+    },
+    {
+      "File": "data/scores/entry_045.npz",
+      "SHA256": "f69e51538247582e89be383f01d174fd2c375e5abc118d5cc299ecd6c6d1752d"
+    },
+    {
+      "File": "data/scores/entry_046.mat",
+      "SHA256": "46916fc36b4b183678c8055b8bae31f8c2b162c6c27f75cb584c0ea8e612ec2e"
+    },
+    {
+      "File": "data/scores/entry_046.npz",
+      "SHA256": "a937b13b034b7d26bc2d7141bd26b4245b4571f8288729d8a2b9401e77bc722c"
+    },
+    {
+      "File": "data/scores/entry_047.mat",
+      "SHA256": "5feaaa7fd4d887a454f9f2df609793f2bfad88a5bb530ada36a25c6d31cd64ac"
+    },
+    {
+      "File": "data/scores/entry_047.npz",
+      "SHA256": "2b6d17034a53499d35ddaa0188176a6d434d79b8a7cee91a1a16a5e34d177ad2"
+    },
+    {
+      "File": "data/scores/entry_048.mat",
+      "SHA256": "1054c5e9f645854e943df6cd196f1edcd18faafcec17657b53adfa4e8336bb09"
+    },
+    {
+      "File": "data/scores/entry_048.npz",
+      "SHA256": "a40bcf0fee8f16f0518f2ed404728f1b66426932b075e6bce2ea5a9b54ad2209"
+    },
+    {
+      "File": "matlab/analysis/p1_analyze.m",
+      "SHA256": "67156fa8f11cad698ff46ffd96d2a25c6f5ee672ac02805b09fcf77f18ebd33a"
+    },
+    {
+      "File": "matlab/analysis/p1_auc_batch.m",
+      "SHA256": "8309a52c270c6e98a4bc0e4d05804d501863bf4016774fc024368ca627759445"
+    },
+    {
+      "File": "matlab/analysis/p1_math_smoke_test.m",
+      "SHA256": "298cfd62d6f653bea829a3e6f9c94486188930a57607299c48acf5bfa528214f"
+    },
+    {
+      "File": "matlab/analysis/p1_plot.m",
+      "SHA256": "0ded6deeb531d73fb511d623fb629088676e1385642a5227c2193261e0ca7581"
+    },
+    {
+      "File": "matlab/analysis/p1_predict_indices.m",
+      "SHA256": "402072ee9fac29a114565f02c5ae3b9ad671d6cba32996d9c1123cb70a2ad870"
+    },
+    {
+      "File": "matlab/gradcam/final_gradcam_guard_test.m",
+      "SHA256": "c593e178295fa8c3c51afcfdf667ca764961fa437108d83a52feae2910796df1"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_condition.m",
+      "SHA256": "f05303629cc4eb8ec0678c3d85ac576cab4c37d824c411c6cfb15fe9ea8f7fea"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_input.m",
+      "SHA256": "785f0eeb9fbc845cd5776992297649c25b94ce06523df2b89a91de9b57bdf330"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_map.m",
+      "SHA256": "90c8ef53124570102afc6d9cbf83e7e073315e723cdc6c39f123765be70efd28"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_math_test.m",
+      "SHA256": "2fad236b5561b81c41f82441c53cfb258ab267f42736a9dea23cf4e561fffbde"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_metrics.m",
+      "SHA256": "566afdbe10442ac8e050fd88e3e1c6c0ac3bb495ca136f0474dce1b45b275744"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_network.m",
+      "SHA256": "23b99636703e3f0a0a55c16ff64202bbb4cbc5d0495090b9b073a961af286683"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_plot_pair.m",
+      "SHA256": "55b539ad4d12f7a507b6f929296096a74fda38f34262e56865d1e10dafd25cb8"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_plot_summary.m",
+      "SHA256": "ff578c8941c1c60d971fe1a0f68fb64e698a3d9df78653f915cb4c7d386ea06f"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_randomization.m",
+      "SHA256": "a9e9ef15ea8a7db20acbe4ce41b4b5aeddea068f813c51a06a7bf0c453424034"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_replay_guard.m",
+      "SHA256": "80b352a9a7603b0374d836b41356f5c45b25c31223fa5eb43c6626c70732fbc4"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_score.m",
+      "SHA256": "52f0dc976c6cd19c35d3f06fba466e90d0fcb8e2375eace48ef21811854a1385"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_select.m",
+      "SHA256": "70ab43f18b4a815c56f582b7b09a01f42c16177db99745989c32b88df7c54e89"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_summary.m",
+      "SHA256": "5dfd914a12c5c0c4c762205ab46bb90d099a036cbb5798732300523031c17d30"
+    },
+    {
+      "File": "matlab/gradcam/p1_cam_verify_file.m",
+      "SHA256": "35a02b269adb8b4558ba0acf7551fe85e6fc0b4b7127cb721eacee7eab0cc113"
+    },
+    {
+      "File": "matlab/gradcam/p1_gradcam_defaults.m",
+      "SHA256": "27b2857a4e9b32cf8440b181374c3370c9a5fc549bf6477828c2725fb60efdfb"
+    },
+    {
+      "File": "matlab/gradcam/run_paper1_gradcam.m",
+      "SHA256": "8619958485ac8b43434303c2ab68dd368c7c97268f891505145e927b3a3f59ed"
+    },
+    {
+      "File": "matlab/load_frozen_thresholds.m",
+      "SHA256": "3008f922b477d16ba3e4ca558659a739f83bf9b8e45730fbe293ebb3a3c66375"
+    },
+    {
+      "File": "matlab/load_locked_cohort.m",
+      "SHA256": "bdad62417c0c9debf8c03a7a6b69a6ec7a48c200a6730e6421f6c05686c1ee94"
+    },
+    {
+      "File": "matlab/load_saved_scores.m",
+      "SHA256": "d83025690fa1a936e85cebd089aadf6217c8a062cc968493a9f4070a4dba3eb7"
+    },
+    {
+      "File": "matlab/octdl/analyze_results.m",
+      "SHA256": "07e98cdf0eb0d7e015235fed3d519b7ced6f5bf3cd956fd78ca01acb56b37739"
+    },
+    {
+      "File": "matlab/octdl/assert_leakage.m",
+      "SHA256": "93d5cb19f6822a6730a05959f70ff34c63f74cf62a3f76f7cb7e58c9df60882e"
+    },
+    {
+      "File": "matlab/octdl/check_environment.m",
+      "SHA256": "a206e54e6e52f997db2a00a54f56112ec2cd86100fd0dd39c51f02b4aae9c13c"
+    },
+    {
+      "File": "matlab/octdl/compress_test.m",
+      "SHA256": "ae7b1468b7c6be9de65fe5c96d35c80fb2f9910782f3fe3ec0e4537d8ca22712"
+    },
+    {
+      "File": "matlab/octdl/group_duplicate_patients.m",
+      "SHA256": "a521ce5b1a05b3aba6b4e1684fb9f50f507c507fb7ef2332b5b4a605dfd55ffe"
+    },
+    {
+      "File": "matlab/octdl/hash_oct_pixels.m",
+      "SHA256": "195432a25d72f4e2b3d0dd31171979a9388261a482784210a27314cdd63b33b0"
+    },
+    {
+      "File": "matlab/octdl/load_octdl.m",
+      "SHA256": "1ffa49f5c7a20c23a9e4a18e2fa2a624f1d8fe84f02aaf633d64219a0791cd62"
+    },
+    {
+      "File": "matlab/octdl/make_datastore.m",
+      "SHA256": "6136ac3d59b1042da0a84bca4b5211756c3f9427c464cfcd8b77b609ce428eaa"
+    },
+    {
+      "File": "matlab/octdl/patient_split.m",
+      "SHA256": "01cd8f2597586b33d6478c864415d859f23a8dd6b702daeace4b84a5ddb769ac"
+    },
+    {
+      "File": "matlab/octdl/read_oct.m",
+      "SHA256": "b044f5193e3a3dced75074fec46cb63cb48d4a7b09721ee9bdcf3eba237bcbb4"
+    },
+    {
+      "File": "matlab/octdl/smoke_test.m",
+      "SHA256": "4183e7dff40ba2dc80c9244563689f7491c973ab42701ed9e8a91290919f1df9"
+    },
+    {
+      "File": "matlab/octdl/study_config.m",
+      "SHA256": "57e2c110a9a4453991aff13030472f32da750c47631372830e04558f16665bfa"
+    },
+    {
+      "File": "matlab/replication/p1_hash_file.m",
+      "SHA256": "611393dfdf9163a116f231f3b594b0dda93ec7575488809db0b119ba862fd455"
+    },
+    {
+      "File": "matlab/replication/p1_hash_pixels.m",
+      "SHA256": "c55675c69b483c40343d7a7c8c70eff648743f19c792a7d0ae17716765e7a6f5"
+    },
+    {
+      "File": "matlab/replication/p1_link_groups.m",
+      "SHA256": "ad4454d465fcf3bc809438dca6e376b4642cc2a418a6f1439cda977ab750a476"
+    },
+    {
+      "File": "matlab/replication/p1r_encode.m",
+      "SHA256": "b4c46d37ed2d66af1ec98bab1bc09ef4f42daa816f3b6c26f0903acb2e5c5fc8"
+    },
+    {
+      "File": "matlab/replication/p1r_evaluate.m",
+      "SHA256": "78b8a3b5ceae91c4e1df3cdee7a42f0472aec91e02f091c78cf76fd7b6b7636a"
+    },
+    {
+      "File": "matlab/replication/p1r_group_ids.m",
+      "SHA256": "93c86239f73cec07550fd760d6e4fb93955fe1f660775cdf3db1923a0008c1d9"
+    },
+    {
+      "File": "matlab/replication/p1r_hash.m",
+      "SHA256": "96bf5938f5ca4c042e500ac9c20fab4b4d429fa4caed3a0e76d74c3744129e64"
+    },
+    {
+      "File": "matlab/replication/p1r_partition.m",
+      "SHA256": "d2585cbb3de25de2e7d83430013114206be7789bb85dd4825d8dcfcea3fd0a06"
+    },
+    {
+      "File": "matlab/replication/p1r_predict.m",
+      "SHA256": "df7d2cef5c1dff31105f708b96bc1d6d59fd55150a506ac71da48d19c651017e"
+    },
+    {
+      "File": "matlab/replication/p1r_read_oct.m",
+      "SHA256": "37b0ed2012372a9b0653215568255db80bcb0b928689e1d4f2ea3100992efa21"
+    },
+    {
+      "File": "matlab/replication/p1r_readtable.m",
+      "SHA256": "62363474d3f6c9d6861639ab4d1b70c94ac401d916abd5d4e6a3152f31bf83f4"
+    },
+    {
+      "File": "matlab/replication/p1r_threshold_policy.m",
+      "SHA256": "df676c6baf75823d26affe51a47c308167ffebe0e4f5b834a84adb495bf9640b"
+    },
+    {
+      "File": "matlab/replication/p1r_train.m",
+      "SHA256": "88fab926587152d88664663b6a66b6683fdfee9f79998283af7d58f4cc3ef8c1"
+    },
+    {
+      "File": "matlab/replication/p1r_verify_images.m",
+      "SHA256": "4230805a3274bd94775d4e0aba54d50942b13959e3d2cd4e85b553f537c7500c"
+    },
+    {
+      "File": "matlab/reproduction_config.m",
+      "SHA256": "bacb3e256d092ca4d4ca864ad9aef94ef1b2cdd171e49d42aabbe9d09f6ec7a4"
+    },
+    {
+      "File": "matlab/reproduction_smoke_test.m",
+      "SHA256": "6f849106311597a8b30d51882697207666f7944ea7f912819b5edbeed80e4812"
+    },
+    {
+      "File": "matlab/run_gradcam_reproduction.m",
+      "SHA256": "f76429efd1328509e0abb2cfb6b39c82fd2b4da84b123ea6de0eeca4d2ca654f"
+    },
+    {
+      "File": "matlab/run_image_experiment.m",
+      "SHA256": "e25b962d0e0d5eba9993e83374465ee2a9ed100b4df6b2914690ab3ceba5f406"
+    },
+    {
+      "File": "matlab/run_inference_analysis.m",
+      "SHA256": "19fe2aec1ffb7862722f2cc7723a01687bc6e7f43575960fad33cf3a3fb60d5e"
+    },
+    {
+      "File": "matlab/run_saved_analysis.m",
+      "SHA256": "9aaefee10437d3b9bc7b4000132ade2d9647e5fc14d7dda8a10876f4b8897b82"
+    },
+    {
+      "File": "matlab/setup_reproduction.m",
+      "SHA256": "0269d2d29f3fa9a61a2c8db1b1707ebe57fdd8c6d66c44a25e7f46ccfebf53dc"
+    },
+    {
+      "File": "matlab/source_inventory.json",
+      "SHA256": "928490373beee9e7b8a971f064e422094a45b542b49c3b086fb1cf92a5c71558"
+    },
+    {
+      "File": "matlab/study_paths.m",
+      "SHA256": "e0e9c04144df165a13868b4af5d44e7836861a3c3a1b76d9403d60340e3850ad"
+    },
+    {
+      "File": "matlab/test_frozen_thresholds.m",
+      "SHA256": "ea371c24eb258b6241699b0073598d0ebe5759ba7c2d60eb7ba9942f7ce30bed"
+    },
+    {
+      "File": "matlab/validate_reproduction.m",
+      "SHA256": "c5cc2dad3b298b58b18feddf58ffde43fcad1acc2d95ac49d58943305e16263d"
+    },
+    {
+      "File": "python/figures/__init__.py",
+      "SHA256": "178284a2fe2c05cb38dd23cc02b32c41f501bb5d6d90ecde42eeaf97cb6955ce"
+    },
+    {
+      "File": "python/figures/matlab_source/build_figure_4.m",
+      "SHA256": "7b8b9f09807519a268e222e88a78ddbe66eb6ca24e134fd08702befe35cb4fdf"
+    },
+    {
+      "File": "python/figures/matlab_source/build_figures_2_3.m",
+      "SHA256": "271d8ff38697b44080322b69d83768f5781a468d33137783ed03a81321370d13"
+    },
+    {
+      "File": "python/figures/matlab_source/build_mean_ci_plots.m",
+      "SHA256": "ff17ffbbc293453cc3d327f4cd64a0bddff804f4aeb205820617c85ae87eddb2"
+    },
+    {
+      "File": "python/figures/matlab_source/build_publication_curves.m",
+      "SHA256": "e79f22515a6574cf0e351ed8d5d309c874c241d1a04ff67cbcced454d198ef11"
+    },
+    {
+      "File": "python/figures/reproduce_figures.py",
+      "SHA256": "bd925e6516cb0947bc74796c3fe1f04482fc0ccde8bec6ad10a5254f69a7d3e4"
+    },
+    {
+      "File": "python/octstudy/__init__.py",
+      "SHA256": "1a14e2e43809133ed3e0043ea4146a67e193235e50c227ed04136662c6bf441b"
+    },
+    {
+      "File": "python/octstudy/analysis.py",
+      "SHA256": "04bb98e90ed675c55fc5d4181e5328ba45c2bae0a1ceb0ad3f6fce9d7daf1163"
+    },
+    {
+      "File": "python/octstudy/codec.py",
+      "SHA256": "665df940f90e1c8b048c56a7b67bef9240295594018c8d4bee8560c316da606e"
+    },
+    {
+      "File": "python/octstudy/reporting.py",
+      "SHA256": "3d1a16502680f5df7ac9e748820d29e7ccec3429bfb6adf9c06929b650d3de8d"
+    },
+    {
+      "File": "python/octstudy/statistics.py",
+      "SHA256": "3df5648f6c6971ceebc530f24a3ac79aa4abb0fb72122f5866a14a2e6dba934e"
+    },
+    {
+      "File": "reproduce.py",
+      "SHA256": "3c62ce1245c5c400d8b82367e2ca5d3391c1af32ffee8c5d4e34ddcd494789a7"
+    },
+    {
+      "File": "tests/test_portability.py",
+      "SHA256": "729b49fa005cac4f732619a3e0e26422f2928ffe883d27379d1f8877f64c6f0a"
+    },
+    {
+      "File": "tests/test_statistics.py",
+      "SHA256": "d21d52a75bc071644accf46668923565cb13b5e0a8954b2ee35a4ee82a9ebaae"
+    },
+    {
+      "File": "tools/build_release.py",
+      "SHA256": "425bd8df3755ca7490d542db80fc86538e750674500545cdddf5a1e609c5f268"
+    },
+    {
+      "File": "tools/collect_checkpoints.py",
+      "SHA256": "80b85b08fab973d9a08b31b63be9fc3e4c4150646d5eb04dced5a6f1429887d7"
+    }
+  ]
+}

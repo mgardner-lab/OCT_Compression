@@ -1,0 +1,53 @@
+% Requires \usepackage{booktabs,multirow} in the manuscript preamble.
+% Use table* instead of table for a full-width float in a two-column paper.
+% Designed and checked at a text width of125mm; no resizebox is used.
+\begin{table}[t]
+\centering
+\caption{Reference accuracy and outcomes at JPEG quality 20. Entries are means across three seed-specific fits [pointwise 95\% linked-group bootstrap confidence intervals].}
+\label{tab:jpeg20}
+\begingroup
+\fontsize{9}{10.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+\textbf{Cohort/task} & \textbf{Model} &
+\shortstack{\textbf{Reference}\\\textbf{accuracy (\%)}} &
+\shortstack{\textbf{Q20}\\\textbf{switched (\%)}} &
+\shortstack{\textbf{Accuracy}\\\textbf{change (pp)}} \\
+\midrule
+\multirow{3}{*}{OCTDL (7)} & R18 & $89.09\,[84.38,92.99]$ & $3.91\,[2.46,5.57]$ & $+0.41\,[-0.68,1.53]$ \\
+ & R50 & $90.95\,[87.38,93.99]$ & $4.42\,[2.42,6.73]$ & $-1.75\,[-3.81,0.10]$ \\
+ & MV2 & $89.40\,[85.48,92.83]$ & $10.29\,[6.88,14.23]$ & $-2.37\,[-5.40,0.31]$ \\
+\addlinespace[3pt]
+\multirow{3}{*}{Kermany (4)} & R18 & $85.09\,[82.07,87.86]$ & $3.79\,[2.94,4.67]$ & $-0.31\,[-1.10,0.47]$ \\
+ & R50 & $84.28\,[81.21,87.04]$ & $4.18\,[3.24,5.19]$ & $-0.66\,[-1.55,0.20]$ \\
+ & MV2 & $82.42\,[79.28,85.44]$ & $8.90\,[7.47,10.41]$ & $-1.36\,[-2.53,-0.22]$ \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{OLIVES biomarkers}} \\
+\addlinespace[1pt]
+\multirow{2}{*}{DRT/ME} & R18 & $88.68\,[84.08,92.79]$ & $1.34\,[0.92,1.73]$ & $+0.12\,[-0.19,0.50]$ \\
+ & R50 & $88.31\,[84.07,92.31]$ & $1.02\,[0.65,1.43]$ & $0.00\,[-0.39,0.32]$ \\
+\addlinespace[2pt]
+\multirow{2}{*}{IRF} & R18 & $83.92\,[78.45,88.95]$ & $1.97\,[1.36,2.62]$ & $-0.12\,[-0.61,0.39]$ \\
+ & R50 & $85.40\,[80.27,89.88]$ & $2.07\,[1.34,2.82]$ & $-0.27\,[-0.81,0.17]$ \\
+\addlinespace[2pt]
+\multirow{2}{*}{FAVF} & R18 & $76.02\,[66.40,83.52]$ & $3.09\,[2.14,4.40]$ & $-0.32\,[-0.86,0.29]$ \\
+ & R50 & $74.10\,[64.83,81.53]$ & $3.28\,[2.47,4.29]$ & $-0.07\,[-0.79,0.63]$ \\
+\addlinespace[2pt]
+\multirow{2}{*}{IRHRF} & R18 & $76.19\,[65.91,84.95]$ & $3.50\,[2.48,4.66]$ & $-0.10\,[-0.92,0.64]$ \\
+ & R50 & $77.48\,[68.18,85.51]$ & $3.06\,[2.13,4.11]$ & $-0.34\,[-0.85,0.15]$ \\
+\addlinespace[2pt]
+\multirow{2}{*}{PAVF} & R18 & $75.61\,[65.15,83.96]$ & $3.77\,[2.62,5.05]$ & $-0.07\,[-0.63,0.43]$ \\
+ & R50 & $74.56\,[63.61,83.07]$ & $4.25\,[3.30,5.15]$ & $-0.22\,[-1.28,0.91]$ \\
+\bottomrule
+\end{tabular*}
+\endgroup
+\par\vspace{4pt}
+\begin{minipage}{\linewidth}
+\fontsize{8}{9.5}\selectfont\raggedright
+\textit{Note.} Parentheses after cohort names indicate class counts. R18, ResNet-18; R50, ResNet-50; MV2, MobileNetV2. Accuracy change is relative to reference, in percentage points (pp).
+\par\smallskip
+DRT/ME, diffuse retinal thickening/macular edema; IRF, intraretinal fluid; FAVF, fully attached vitreous face; IRHRF, intraretinal hyperreflective foci; PAVF, partially attached vitreous face. All OLIVES outputs share 13 held-out patients. Q20 is illustrative; no equivalence margin was specified.
+\end{minipage}
+\end{table}

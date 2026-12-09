@@ -1,0 +1,344 @@
+{
+  "state": "passed",
+  "figure_inputs_verified": 37,
+  "figure_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "codec_pages": [
+    "supp_codec_octdl_seven_class",
+    "figure9_kermany_bitrate",
+    "supp_codec_olives_replication_drt_me",
+    "supp_codec_olives_replication_fluid_irf",
+    "supp_codec_olives_replication_fully_attached_vitreous_face",
+    "supp_codec_olives_replication_ir_hrf",
+    "supp_codec_olives_replication_partially_attached_vitreous_face"
+  ],
+  "table2_rows": 16,
+  "numeric_reference_checks": {
+    "multiclass": {
+      "rows": 84,
+      "numeric_values": 1260,
+      "maximum_absolute_difference": 5.684341886080802e-14
+    },
+    "olives": {
+      "rows": 140,
+      "numeric_values": 2100,
+      "maximum_absolute_difference": 5.684341886080802e-14
+    },
+    "q20": {
+      "rows": 16,
+      "numeric_values": 96,
+      "maximum_absolute_difference": 4.085620730620576e-14
+    },
+    "directions": {
+      "rows": 12,
+      "numeric_values": 12,
+      "maximum_absolute_difference": 1.021405182655144e-14
+    },
+    "curves": {
+      "rows": 182,
+      "numeric_values": 728,
+      "maximum_absolute_difference": 7.105427357601002e-14
+    }
+  },
+  "input_modes": {
+    "main_figures": "regenerated paired-analysis exports",
+    "codec_curves": "regenerated architecture-mean bootstrap curves"
+  },
+  "sample_images": 9,
+  "gradcam_sample_panels": 20,
+  "dpi": 300,
+  "matplotlib": "3.11.2",
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "new_training": false,
+  "new_inference": false,
+  "new_encoding": false,
+  "new_gradcam": false,
+  "figure_scope": "Data-equivalent Python layouts; original MATLAB-rendered targets included separately. Font/layout variation is expected.",
+  "files": [
+    {
+      "File": "figure1_workflow.pdf",
+      "Bytes": 31651,
+      "SHA256": "a62855899353eaa53efd18006a419dcfe1fd959117d03d43ea309d7de8ca7b85"
+    },
+    {
+      "File": "figure1_workflow.png",
+      "Bytes": 234171,
+      "SHA256": "2f84069e0282e9e578b389ccef6a0bc740e2287516a7b231208274633997b5cd"
+    },
+    {
+      "File": "figure1_workflow.svg",
+      "Bytes": 17301,
+      "SHA256": "850b8bc90db65d6116bcb5d8a82917652518c8ad0e22ddfd09c85738cd557cb5"
+    },
+    {
+      "File": "figure2_accuracy_scan_switching.pdf",
+      "Bytes": 43497,
+      "SHA256": "ee6e572a630442d2e4ad810eaaa6bce9833ec36c0a63652ec186c68113b6ad68"
+    },
+    {
+      "File": "figure2_accuracy_scan_switching.png",
+      "Bytes": 311591,
+      "SHA256": "33c32b1503100609f1e54f99055c6cb5092a587b181920784f20f28f3bbf203c"
+    },
+    {
+      "File": "figure2_accuracy_scan_switching.svg",
+      "Bytes": 143730,
+      "SHA256": "1134dd258c7c29487ec539621e9bc9cfd39c32f5c557238a681fbd31a6113243"
+    },
+    {
+      "File": "figure2_accuracy_scan_switching_data.json",
+      "Bytes": 16069,
+      "SHA256": "36bcec0b5758f8a7f055a53bc7a092d6826b9cda8a5d5a5b3f006b2ee167971c"
+    },
+    {
+      "File": "figure3_linked_group_switching.pdf",
+      "Bytes": 33197,
+      "SHA256": "0d09d255e6ed0c3c2cfb5ad5926f6fd8876773c800cbf7abfa2538e4206d4732"
+    },
+    {
+      "File": "figure3_linked_group_switching.png",
+      "Bytes": 279173,
+      "SHA256": "2e87cd4e2e7953be9241586ec423386d8e9aa03fd07458db0ab33c35ede236a1"
+    },
+    {
+      "File": "figure3_linked_group_switching.svg",
+      "Bytes": 87784,
+      "SHA256": "39f346afebc8a20ec98ed95bf6b41239cdb35c9f905b075980c73561d7e43e59"
+    },
+    {
+      "File": "figure3_linked_group_switching_data.json",
+      "Bytes": 8085,
+      "SHA256": "fff8c9a883e6fa6cf396cde049c0f522368bd2086b61aa47774b1972fe7a3f29"
+    },
+    {
+      "File": "figure4_olives_biomarkers.pdf",
+      "Bytes": 38097,
+      "SHA256": "3d1ee208c3788ab552ebdfa267a720885fb84f4f79cae1420819704a55ef5fcf"
+    },
+    {
+      "File": "figure4_olives_biomarkers.png",
+      "Bytes": 409159,
+      "SHA256": "b055121cfa127a4a87f61b2c3fb68aa3ed6c47daca6e5ff2ff883b5fa744291d"
+    },
+    {
+      "File": "figure4_olives_biomarkers.svg",
+      "Bytes": 124304,
+      "SHA256": "27ed8d4c268e5cf01aa1c721a70d829d345a1a5c993b08857823ceb13aa1fcee"
+    },
+    {
+      "File": "figure5_compression_examples.pdf",
+      "Bytes": 924160,
+      "SHA256": "74ee911416ceb5d751a279d0b66e8454d2e1c0bb5b16744c915391c5b126fdc7"
+    },
+    {
+      "File": "figure5_compression_examples.png",
+      "Bytes": 1276347,
+      "SHA256": "78af0c507303da8ed7f1de45e8d2bf1a2b7ff4dcf91cdee28865af1bb6218f16"
+    },
+    {
+      "File": "figure5_compression_examples.svg",
+      "Bytes": 1428570,
+      "SHA256": "d754578522021d752af75f2640babc884894a3785d39e01b87bd36b47a1f3a37"
+    },
+    {
+      "File": "figure6_q20.pdf",
+      "Bytes": 28158,
+      "SHA256": "87a52b3ea8977c44965275ec3c61eac481cc7854f1100dd19b6fa7485074b62c"
+    },
+    {
+      "File": "figure6_q20.png",
+      "Bytes": 122979,
+      "SHA256": "c40a783ab594d4e7f244ea8e3e767663deea1435364d3424bcb3209fe246e19a"
+    },
+    {
+      "File": "figure6_q20.svg",
+      "Bytes": 41279,
+      "SHA256": "cffc1b9a0e26992e7c112ffd67928da9d324f93ade8115649a063b4863f5de57"
+    },
+    {
+      "File": "figure7_directional_transitions.pdf",
+      "Bytes": 18426,
+      "SHA256": "aab5c67480800b4c53f8ce95251e2c91b2631814253a9380733e14e05f0725f5"
+    },
+    {
+      "File": "figure7_directional_transitions.png",
+      "Bytes": 91513,
+      "SHA256": "e81ad742c485bdcab8c9f6ee2dd6aa71a10fd08ae511ebacc0a7278e9e28680a"
+    },
+    {
+      "File": "figure7_directional_transitions.svg",
+      "Bytes": 19386,
+      "SHA256": "80b33299b6eeeb7d6674c0526e315d04d10c08195ffcfaec03a49b53f237fe22"
+    },
+    {
+      "File": "figure7_matrix.csv",
+      "Bytes": 249,
+      "SHA256": "04b6c6d3ab4c238dc2f9b783350ddf68c6c00abd3addf7453c1b595ec6c12329"
+    },
+    {
+      "File": "figure8_gradcam_examples.pdf",
+      "Bytes": 2546330,
+      "SHA256": "530b48206a9062f3461880ee01790248cd5b3fd1bc9e5138f59d956fa4ce4b84"
+    },
+    {
+      "File": "figure8_gradcam_examples.png",
+      "Bytes": 3033633,
+      "SHA256": "7af63580d0465b3859e1f344dc09ddc1a3c2429e1ac6f5993962ad452e1372a5"
+    },
+    {
+      "File": "figure8_gradcam_examples.svg",
+      "Bytes": 3626141,
+      "SHA256": "0dba7e640a90ffe816bf68ecb8d27f7e4d91a074bd1178515fcdf018c0423dcf"
+    },
+    {
+      "File": "figure9_kermany_bitrate.pdf",
+      "Bytes": 25109,
+      "SHA256": "18c04e54de6b550d6d145b78999381d575acc0159a57dc3b09d3fc5e9a1116ec"
+    },
+    {
+      "File": "figure9_kermany_bitrate.png",
+      "Bytes": 168632,
+      "SHA256": "8b92391cc30a875a96a5e581b007bef0b10043e4aefab9c479326f26e64ceab3"
+    },
+    {
+      "File": "figure9_kermany_bitrate.svg",
+      "Bytes": 25960,
+      "SHA256": "02f762fd90d1414450a0d1056d514600e2d7495a98d2f3e37a0b1fb3acf9b333"
+    },
+    {
+      "File": "input_curves.csv",
+      "Bytes": 26692,
+      "SHA256": "ec5773eaf803343f626b65a13589a06d047b4e4b5e4800937bc4efbbd0b56656"
+    },
+    {
+      "File": "input_directions.csv",
+      "Bytes": 2631,
+      "SHA256": "c4076cfcb4eb3f74d30c630b162112ea497189d5080b1f81a807a3ae4c3d8b0b"
+    },
+    {
+      "File": "input_multiclass.csv",
+      "Bytes": 29049,
+      "SHA256": "7f104c0a517258f2d5c7f0000f97c1c0fd5af8169187f16e635f812f95262d94"
+    },
+    {
+      "File": "input_olives.csv",
+      "Bytes": 48606,
+      "SHA256": "37ffb8f222403ada15952932e055a750c292d825c941533882aab875329512e4"
+    },
+    {
+      "File": "input_q20.csv",
+      "Bytes": 5986,
+      "SHA256": "ed5112f09508eeb4e9caf6129aeee66fc9b1ecbe4632b842a6db4187c40b8374"
+    },
+    {
+      "File": "supp_codec_octdl_seven_class.pdf",
+      "Bytes": 25104,
+      "SHA256": "24e0a8ece924b0ec3f4c7b7a90b9d20512589c6977834ecc6343e5855dcee5cc"
+    },
+    {
+      "File": "supp_codec_octdl_seven_class.png",
+      "Bytes": 156027,
+      "SHA256": "341aab705cc5fd67edb0db01ddd5a80719e40be692d8021a8117a631b27ef47f"
+    },
+    {
+      "File": "supp_codec_octdl_seven_class.svg",
+      "Bytes": 25967,
+      "SHA256": "d5537c872c69419f7cd431305956ba113df573c840f29938fd480e606155f549"
+    },
+    {
+      "File": "supp_codec_olives_replication_drt_me.pdf",
+      "Bytes": 25941,
+      "SHA256": "54117c62728b50b1cbae738d0130898b4eadca19b7ee69f9718f0cf9bf8b9a05"
+    },
+    {
+      "File": "supp_codec_olives_replication_drt_me.png",
+      "Bytes": 148023,
+      "SHA256": "37b4b960fdee9aeab866eb3a83ae30b9e92b3ae04e304f651a2f187f5e77bf70"
+    },
+    {
+      "File": "supp_codec_olives_replication_drt_me.svg",
+      "Bytes": 25966,
+      "SHA256": "11bf97315c9ae5fb90fa5d13357731223c4698053551e88561d3cb385bba93d1"
+    },
+    {
+      "File": "supp_codec_olives_replication_fluid_irf.pdf",
+      "Bytes": 25503,
+      "SHA256": "df065256eb51c489723a57deaa39030da6de094e3be8421fedf7828d7875b258"
+    },
+    {
+      "File": "supp_codec_olives_replication_fluid_irf.png",
+      "Bytes": 153266,
+      "SHA256": "5cd715092ba8d7419f4b92e1726a67e1e86b08f5f2bc13e42a8cce6ff1de48ce"
+    },
+    {
+      "File": "supp_codec_olives_replication_fluid_irf.svg",
+      "Bytes": 25957,
+      "SHA256": "578f6818dc0c3bd54c940f625dd358c69342757ae99739335076c055c03851ed"
+    },
+    {
+      "File": "supp_codec_olives_replication_fully_attached_vitreous_face.pdf",
+      "Bytes": 25300,
+      "SHA256": "fccdceccc51c567105f775dbe076611c8878daba0710d55076aaab084723893d"
+    },
+    {
+      "File": "supp_codec_olives_replication_fully_attached_vitreous_face.png",
+      "Bytes": 157454,
+      "SHA256": "a0fec6f6230d013785f76dde298e75861bda3cb4f34e02076e9660b655d1d387"
+    },
+    {
+      "File": "supp_codec_olives_replication_fully_attached_vitreous_face.svg",
+      "Bytes": 25967,
+      "SHA256": "34cb0c5497af0a6748ade7ad6f50e881dfb5b88fe41dc328ad027466e85c2338"
+    },
+    {
+      "File": "supp_codec_olives_replication_ir_hrf.pdf",
+      "Bytes": 25573,
+      "SHA256": "90234f3529a78e0f85ddd7be192f4b280ef6a896785be9070ad59d728bfc6709"
+    },
+    {
+      "File": "supp_codec_olives_replication_ir_hrf.png",
+      "Bytes": 155883,
+      "SHA256": "96fa5975c264ad1bc33a3aa52800d917f22f615f24082aa5090e6e72b2ebc545"
+    },
+    {
+      "File": "supp_codec_olives_replication_ir_hrf.svg",
+      "Bytes": 25974,
+      "SHA256": "88f14b80289c96b6eaae33a8f22b62547ff2a877b09633fa8b2d3143959ea4bc"
+    },
+    {
+      "File": "supp_codec_olives_replication_partially_attached_vitreous_face.pdf",
+      "Bytes": 25448,
+      "SHA256": "17b3a526d26232ee184c3622d50d7a16df867ffd510666b0fe80876fe7221c92"
+    },
+    {
+      "File": "supp_codec_olives_replication_partially_attached_vitreous_face.png",
+      "Bytes": 156682,
+      "SHA256": "8eb8d762670930400185b7b9b688a8108164035d20352f67f7c0ca3aee5187ad"
+    },
+    {
+      "File": "supp_codec_olives_replication_partially_attached_vitreous_face.svg",
+      "Bytes": 25952,
+      "SHA256": "cc3544f77d733ea68f39c50a6157d9f7a6d702314a94bde6c559e0709ca05085"
+    },
+    {
+      "File": "table2_q20.csv",
+      "Bytes": 3553,
+      "SHA256": "f7c31a052ddb8ebabf85ba89afb8de67efaafbfbf4187599fc7f0035aa50a1b3"
+    },
+    {
+      "File": "table2_q20.tex",
+      "Bytes": 2317,
+      "SHA256": "f745a2625749ed7a39826e0ccd74452271f8a5a8ef4fa56803158d8ec3f981d1"
+    }
+  ]
+}

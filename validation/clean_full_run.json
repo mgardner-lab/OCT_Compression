@@ -1,0 +1,13 @@
+{
+  "State": "passed",
+  "Mode": "full",
+  "Python": "3.11.16",
+  "VerifiedReleaseFiles": 267,
+  "NewTraining": false,
+  "NewInference": false,
+  "NewEncoding": false,
+  "Scope": "Saved-score recomputation; quick uses 100 draws and verifies points; full uses 2000 and verifies intervals.",
+  "ElapsedSeconds": 200.746,
+  "ExecutionLocation": "Clean ZIP extraction in a path containing spaces; unrelated working directory.",
+  "CandidateArchiveSHA256": "e8e0acf15756f55985aab4163d1abe5dd38c361ae175c2e40105ee082ee04546"
+}

@@ -1,0 +1,10 @@
+Dataset,Split,NImages,NPatientIDs,NLinkedGroups,NUniquePixels
+OCTDL,train,1451,573,555,1412
+OCTDL,val,289,120,119,287
+OCTDL,test,324,127,119,310
+Kermany_native4,train,2766,549,549,2758
+Kermany_native4,val,659,126,126,658
+Kermany_native4,test,861,167,167,855
+OLIVES_replication,train,6464,61,61,6464
+OLIVES_replication,val,1323,13,13,1323
+OLIVES_replication,test,1372,13,13,1372

@@ -1,0 +1,31 @@
+Split: 84 image rows, 84 patient IDs, 84 independent groups; 0 duplicate-image sets.
+Split: 84 image rows, 84 patient IDs, 84 independent groups; 0 duplicate-image sets.
+Split: 84 image rows, 82 patient IDs, 80 independent groups; 2 duplicate-image sets.
+Synthetic smoke test passed: grouping, leakage rejection, codecs and known switching metrics.
+[Warning: synthetic three_class truth A has 2 independent groups;
+sparse/zero-event intervals are descriptive.] 
+[> In p1_analyze (line 39)
+In p1_math_smoke_test (line 28)
+In reproduction_smoke_test (line 5)
+In validate_reproduction (line 7)] 
+[Warning: synthetic three_class truth B has 2 independent groups;
+sparse/zero-event intervals are descriptive.] 
+[> In p1_analyze (line 39)
+In p1_math_smoke_test (line 28)
+In reproduction_smoke_test (line 5)
+In validate_reproduction (line 7)] 
+[Warning: synthetic three_class truth C has 1 independent groups;
+sparse/zero-event intervals are descriptive.] 
+[> In p1_analyze (line 39)
+In p1_math_smoke_test (line 28)
+In reproduction_smoke_test (line 5)
+In validate_reproduction (line 7)] 
+Paired analysis: synthetic / three_class / fixed seed11 (8 scans, 4 groups)
+Paired analysis: synthetic / three_class / fixed seed22 (8 scans, 4 groups)
+Paper-1 synthetic paired-endpoint, shared-bootstrap and weighted AUROC tests passed.
+Grad-CAM synthetic map and matching tests passed; no real map computed.
+Grad-CAM synthetic map and matching tests passed; no real map computed.
+Strict Grad-CAM score/hash guard tests passed (synthetic only).
+Published frozen-threshold tests passed (synthetic, no network loaded).
+Reproduction smoke tests passed. No real-data model was trained or scored.
+MATLAB input and synthetic validation passed.

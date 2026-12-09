@@ -1,0 +1,542 @@
+{
+  "State": "passed",
+  "ScoreEntries": 48,
+  "DistinctFits": 24,
+  "ArraysIdentical": [
+    {
+      "Entry": 1,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 2,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 3,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 4,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 5,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 6,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 7,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 8,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 9,
+      "ScoresIdentical": true,
+      "Shape": [
+        324,
+        7,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 10,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 11,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 12,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 13,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 14,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 15,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 16,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 17,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 18,
+      "ScoresIdentical": true,
+      "Shape": [
+        861,
+        4,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 19,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 20,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 21,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 22,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 23,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 24,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 25,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 26,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 27,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 28,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 29,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 30,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 31,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 32,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 33,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 34,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 35,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 36,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 37,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 38,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 39,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 40,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 41,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 42,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 43,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 44,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 45,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 46,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 47,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    },
+    {
+      "Entry": 48,
+      "ScoresIdentical": true,
+      "Shape": [
+        1372,
+        2,
+        14
+      ],
+      "MaxAbsoluteDifference": 0.0
+    }
+  ],
+  "IdentityPolicy": "Public dataset IDs retained; personal filesystem prefixes removed; numeric scores and recorded masks unchanged.",
+  "SourceFiles": [
+    {
+      "Source": "octdl/used_train.csv",
+      "SHA256": "bb41b7f88fe0057c03e4fa546f43df8f82d3aa4081ee6cdb53861b1a9943cafa",
+      "Bytes": 398281
+    },
+    {
+      "Source": "octdl/used_val.csv",
+      "SHA256": "bb8d1b698b161a367dc3d32d5176e1ae6812c34b73e8ef9fb3081355f228ee4b",
+      "Bytes": 78767
+    },
+    {
+      "Source": "octdl/used_test.csv",
+      "SHA256": "2cfec9d64ae34ce20e75ec7a43c30d447b61044d9034b5f582b0403b3bd878a1",
+      "Bytes": 88666
+    },
+    {
+      "Source": "kermany/manifest.csv",
+      "SHA256": "6b4a86aa3fc9242b9889e211cae0aed8cdf11cedb3910c0cc3efdbae48c62841",
+      "Bytes": 1619650
+    },
+    {
+      "Source": "olives/cohort.csv",
+      "SHA256": "9214f418dc1baac827b56424fe7e1a83dfa4cfdb91f11154ff355dc5e2e25dfc",
+      "Bytes": 3450643
+    },
+    {
+      "Source": "master/cohort_model_registry.csv",
+      "SHA256": "856b36e02ee48cd85c75d803c50af6762cb3e06a019194891c0dc60ea2df728d",
+      "Bytes": 12511
+    },
+    {
+      "Source": "master/canonical_scores.mat",
+      "SHA256": "85bda80075d08881cca22b539e8608581b8209dd09424d4d954271c5d09df971",
+      "Bytes": 66418948
+    },
+    {
+      "Source": "master/paired_events.csv",
+      "SHA256": "7f1640a6b6b098d5f073e074dfdbf66c45dda53096f7ba9ec15f90cdb74fa461",
+      "Bytes": 310951534
+    },
+    {
+      "Source": "codec/shared_cluster_draws.npz",
+      "SHA256": "3829cefb0947ee4dd6876780476ced4c768c38b24af7d91eb9ce86991831372d",
+      "Bytes": 214034
+    },
+    {
+      "Source": "master/cluster_draws.mat",
+      "SHA256": "f4eb6b5172cae15d031ded7c6ce25679e4c4fc857204495bab6e87f596012984",
+      "Bytes": 280332
+    }
+  ],
+  "NewInference": false,
+  "NewTraining": false
+}

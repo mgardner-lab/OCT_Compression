@@ -1,0 +1,12 @@
+{
+  "State": "passed",
+  "MATLAB": "26.1.0.3312084 (R2026a) Update 4",
+  "SavedScoreEntries": 48,
+  "BootstrapStreams": 3,
+  "DrawsPerStream": 2000,
+  "FrozenThresholdModels": 6,
+  "SyntheticTestsPassed": true,
+  "NewTraining": false,
+  "NewImageInference": false,
+  "ElapsedSeconds": 27.517526833333335
+}

@@ -1,0 +1,1460 @@
+{
+  "state": "passed",
+  "review_date": "2026-12-07",
+  "scope": "Independent audit of exported Table2 against full-master analysis summary and fit registry; not an independent raw-score CI reproduction.",
+  "table_rows": 16,
+  "published_numbers_checked": 144,
+  "maximum_rounding_difference_pp": 0.004986449864500031,
+  "rounding_tolerance_pp": 0.005000001,
+  "task_entries": 48,
+  "fitted_networks": 24,
+  "new_training": false,
+  "new_inference": false,
+  "checks": [
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 89.09,
+      "source": 89.09465020576131,
+      "abs_difference_pp": 0.004650205761308257
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 84.38,
+      "source": 84.3821800090457,
+      "abs_difference_pp": 0.002180009045702036
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 92.99,
+      "source": 92.9934442901686,
+      "abs_difference_pp": 0.0034442901686020377
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.91,
+      "source": 3.9094650205761297,
+      "abs_difference_pp": 0.0005349794238704852
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.46,
+      "source": 2.4615384615384603,
+      "abs_difference_pp": 0.0015384615384603784
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 5.57,
+      "source": 5.5727899327307,
+      "abs_difference_pp": 0.002789932730699718
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": 0.41,
+      "source": 0.41152263374485004,
+      "abs_difference_pp": 0.001522633744850066
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.68,
+      "source": -0.68052368876544,
+      "abs_difference_pp": 0.0005236887654399558
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 1.53,
+      "source": 1.5300836084882898,
+      "abs_difference_pp": 8.360848828981027e-05
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 90.95,
+      "source": 90.9465020576132,
+      "abs_difference_pp": 0.0034979423868009007
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 87.38,
+      "source": 87.3767330777195,
+      "abs_difference_pp": 0.0032669222804884157
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 93.99,
+      "source": 93.9858918284617,
+      "abs_difference_pp": 0.004108171538291572
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 4.42,
+      "source": 4.4238683127572,
+      "abs_difference_pp": 0.003868312757200343
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.42,
+      "source": 2.42015893432244,
+      "abs_difference_pp": 0.00015893432244018513
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 6.73,
+      "source": 6.728967833156591,
+      "abs_difference_pp": 0.0010321668434096765
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -1.75,
+      "source": -1.74897119341564,
+      "abs_difference_pp": 0.001028806584359998
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -3.81,
+      "source": -3.80977182539683,
+      "abs_difference_pp": 0.00022817460317003935
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.1,
+      "source": 0.098634004884,
+      "abs_difference_pp": 0.00136599511600001
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 89.4,
+      "source": 89.40329218107,
+      "abs_difference_pp": 0.0032921810699946263
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 85.48,
+      "source": 85.4830391229729,
+      "abs_difference_pp": 0.0030391229728934377
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 92.83,
+      "source": 92.8283642880417,
+      "abs_difference_pp": 0.0016357119583005897
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 10.29,
+      "source": 10.2880658436214,
+      "abs_difference_pp": 0.0019341563785992832
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 6.88,
+      "source": 6.8765128512167,
+      "abs_difference_pp": 0.0034871487833001424
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 14.23,
+      "source": 14.229094593258901,
+      "abs_difference_pp": 0.0009054067410989575
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -2.37,
+      "source": -2.36625514403292,
+      "abs_difference_pp": 0.003744855967080074
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -5.4,
+      "source": -5.40077979515829,
+      "abs_difference_pp": 0.0007797951582899643
+    },
+    {
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.31,
+      "source": 0.31490942142543,
+      "abs_difference_pp": 0.004909421425429994
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 85.09,
+      "source": 85.0948509485095,
+      "abs_difference_pp": 0.004850948509499631
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 82.07,
+      "source": 82.06583170278819,
+      "abs_difference_pp": 0.0041682972118053385
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 87.86,
+      "source": 87.86135138951519,
+      "abs_difference_pp": 0.001351389515193091
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.79,
+      "source": 3.7940379403794,
+      "abs_difference_pp": 0.0040379403793999735
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.94,
+      "source": 2.9379393578251,
+      "abs_difference_pp": 0.002060642174900096
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 4.67,
+      "source": 4.67291524530454,
+      "abs_difference_pp": 0.002915245304540015
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.31,
+      "source": -0.30971738288811,
+      "abs_difference_pp": 0.0002826171118899823
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -1.1,
+      "source": -1.09995935197527,
+      "abs_difference_pp": 4.064802473013884e-05
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.47,
+      "source": 0.47021754555219,
+      "abs_difference_pp": 0.0002175455521900016
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 84.28,
+      "source": 84.2818428184282,
+      "abs_difference_pp": 0.0018428184282015536
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 81.21,
+      "source": 81.2122673981976,
+      "abs_difference_pp": 0.002267398197602688
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 87.04,
+      "source": 87.03742795871871,
+      "abs_difference_pp": 0.002572041281297288
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 4.18,
+      "source": 4.18118466898955,
+      "abs_difference_pp": 0.0011846689895502749
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 3.24,
+      "source": 3.24348985547634,
+      "abs_difference_pp": 0.0034898554763396206
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 5.19,
+      "source": 5.19140897763599,
+      "abs_difference_pp": 0.0014089776359895723
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.66,
+      "source": -0.65814943863724,
+      "abs_difference_pp": 0.0018505613627600725
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -1.55,
+      "source": -1.54577883472057,
+      "abs_difference_pp": 0.00422116527942995
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.2,
+      "source": 0.19807417492227003,
+      "abs_difference_pp": 0.0019258250777299812
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 82.42,
+      "source": 82.4235385210995,
+      "abs_difference_pp": 0.003538521099500258
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 79.28,
+      "source": 79.2813580428429,
+      "abs_difference_pp": 0.0013580428428952018
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 85.44,
+      "source": 85.4389282046625,
+      "abs_difference_pp": 0.0010717953374950184
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 8.9,
+      "source": 8.90437475803329,
+      "abs_difference_pp": 0.004374758033289794
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 7.47,
+      "source": 7.47261345852895,
+      "abs_difference_pp": 0.002613458528950119
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 10.41,
+      "source": 10.411901456131801,
+      "abs_difference_pp": 0.001901456131800927
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -1.36,
+      "source": -1.3550135501355,
+      "abs_difference_pp": 0.004986449864500031
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -2.53,
+      "source": -2.52644027272519,
+      "abs_difference_pp": 0.0035597272748097986
+    },
+    {
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": -0.22,
+      "source": -0.22443557599806999,
+      "abs_difference_pp": 0.004435575998069985
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 88.68,
+      "source": 88.6783284742468,
+      "abs_difference_pp": 0.0016715257532098349
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 84.08,
+      "source": 84.0815263605442,
+      "abs_difference_pp": 0.0015263605442044081
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 92.79,
+      "source": 92.78607871720111,
+      "abs_difference_pp": 0.003921282798899028
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 1.34,
+      "source": 1.33624878522838,
+      "abs_difference_pp": 0.003751214771620104
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 0.92,
+      "source": 0.91553287981859,
+      "abs_difference_pp": 0.004467120181410045
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 1.73,
+      "source": 1.72684458398744,
+      "abs_difference_pp": 0.003155416012559975
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": 0.12,
+      "source": 0.12147716229348,
+      "abs_difference_pp": 0.0014771622934800083
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.19,
+      "source": -0.19132653061224,
+      "abs_difference_pp": 0.0013265306122400011
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.5,
+      "source": 0.49712192569335,
+      "abs_difference_pp": 0.0028780743066499914
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 88.31,
+      "source": 88.3138969873664,
+      "abs_difference_pp": 0.003896987366402982
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 84.07,
+      "source": 84.06584062196309,
+      "abs_difference_pp": 0.0041593780369026945
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 92.31,
+      "source": 92.31344845630561,
+      "abs_difference_pp": 0.0034484563056054185
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 1.02,
+      "source": 1.02040816326531,
+      "abs_difference_pp": 0.0004081632653099021
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 0.65,
+      "source": 0.65362811791383,
+      "abs_difference_pp": 0.003628117913829998
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 1.43,
+      "source": 1.43343051506317,
+      "abs_difference_pp": 0.0034305150631701586
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": 0.0,
+      "source": 0.0,
+      "abs_difference_pp": 0.0
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.39,
+      "source": -0.38556851311953,
+      "abs_difference_pp": 0.004431486880470015
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.32,
+      "source": 0.3188775510204,
+      "abs_difference_pp": 0.0011224489796000103
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 83.92,
+      "source": 83.91642371234211,
+      "abs_difference_pp": 0.0035762876578928626
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 78.45,
+      "source": 78.44971779920759,
+      "abs_difference_pp": 0.0002822007924123682
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 88.95,
+      "source": 88.9458616780045,
+      "abs_difference_pp": 0.004138321995498018
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 1.97,
+      "source": 1.96793002915452,
+      "abs_difference_pp": 0.002069970845479885
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 1.36,
+      "source": 1.35993683187561,
+      "abs_difference_pp": 6.316812439011166e-05
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 2.62,
+      "source": 2.62390670553936,
+      "abs_difference_pp": 0.003906705539360011
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.12,
+      "source": -0.12147716229348,
+      "abs_difference_pp": 0.0014771622934800083
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.61,
+      "source": -0.60750728862973,
+      "abs_difference_pp": 0.002492711370269962
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.39,
+      "source": 0.38872691933916004,
+      "abs_difference_pp": 0.0012730806608399758
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 85.4,
+      "source": 85.39844509232269,
+      "abs_difference_pp": 0.001554907677316919
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 80.27,
+      "source": 80.27210884353741,
+      "abs_difference_pp": 0.002108843537413918
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 89.88,
+      "source": 89.8810941043084,
+      "abs_difference_pp": 0.0010941043084073954
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 2.07,
+      "source": 2.06511175898931,
+      "abs_difference_pp": 0.004888241010689853
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 1.34,
+      "source": 1.33624878522838,
+      "abs_difference_pp": 0.003751214771620104
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 2.82,
+      "source": 2.81867508908325,
+      "abs_difference_pp": 0.0013249109167499107
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.27,
+      "source": -0.26724975704567,
+      "abs_difference_pp": 0.0027502429543300178
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.81,
+      "source": -0.81109366823652,
+      "abs_difference_pp": 0.0010936682365199069
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.17,
+      "source": 0.17006802721088002,
+      "abs_difference_pp": 6.802721088000618e-05
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 76.02,
+      "source": 76.0204081632653,
+      "abs_difference_pp": 0.0004081632653054612
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 66.4,
+      "source": 66.3987285390347,
+      "abs_difference_pp": 0.001271460965298843
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 83.52,
+      "source": 83.51530612244899,
+      "abs_difference_pp": 0.0046938775510056985
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.09,
+      "source": 3.08551992225462,
+      "abs_difference_pp": 0.004480077745379951
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.14,
+      "source": 2.1379980563654,
+      "abs_difference_pp": 0.0020019436346001562
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 4.4,
+      "source": 4.39873476863272,
+      "abs_difference_pp": 0.001265231367280073
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.32,
+      "source": -0.31584062196307,
+      "abs_difference_pp": 0.004159378036930006
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.86,
+      "source": -0.86342229199372,
+      "abs_difference_pp": 0.003422291993720017
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.29,
+      "source": 0.28780743066457004,
+      "abs_difference_pp": 0.002192569335429939
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 74.1,
+      "source": 74.1010689990282,
+      "abs_difference_pp": 0.001068999028206008
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 64.83,
+      "source": 64.8345107273679,
+      "abs_difference_pp": 0.004510727367900813
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 81.53,
+      "source": 81.52834467120181,
+      "abs_difference_pp": 0.0016553287981935227
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.28,
+      "source": 3.2798833819242,
+      "abs_difference_pp": 0.0001166180757996571
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.47,
+      "source": 2.47151360544218,
+      "abs_difference_pp": 0.0015136054421795997
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 4.29,
+      "source": 4.291180758017489,
+      "abs_difference_pp": 0.0011807580174894028
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.07,
+      "source": -0.07288629737609,
+      "abs_difference_pp": 0.0028862973760899885
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.79,
+      "source": -0.7853498542274,
+      "abs_difference_pp": 0.004650145772600034
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.63,
+      "source": 0.631762228701,
+      "abs_difference_pp": 0.001762228700999957
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 76.19,
+      "source": 76.1904761904762,
+      "abs_difference_pp": 0.0004761904762062841
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 65.91,
+      "source": 65.9072475143904,
+      "abs_difference_pp": 0.002752485609590849
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 84.95,
+      "source": 84.9498906705539,
+      "abs_difference_pp": 0.0001093294461043115
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.5,
+      "source": 3.4985422740524803,
+      "abs_difference_pp": 0.0014577259475196946
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.48,
+      "source": 2.48092093980449,
+      "abs_difference_pp": 0.0009209398044900396
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 4.66,
+      "source": 4.657247514390369,
+      "abs_difference_pp": 0.002752485609630817
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.1,
+      "source": -0.09718172983479001,
+      "abs_difference_pp": 0.002818270165209996
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.92,
+      "source": -0.9232264334305099,
+      "abs_difference_pp": 0.0032264334305098785
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.64,
+      "source": 0.63816391941391,
+      "abs_difference_pp": 0.001836080586089972
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 77.48,
+      "source": 77.4781341107872,
+      "abs_difference_pp": 0.0018658892128087246
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 68.18,
+      "source": 68.1828885400314,
+      "abs_difference_pp": 0.0028885400313924947
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 85.51,
+      "source": 85.5113045218087,
+      "abs_difference_pp": 0.001304521808691561
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.06,
+      "source": 3.06122448979592,
+      "abs_difference_pp": 0.0012244897959199363
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.13,
+      "source": 2.12585034013605,
+      "abs_difference_pp": 0.004149659863950106
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 4.11,
+      "source": 4.10779696493982,
+      "abs_difference_pp": 0.0022030350601802695
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.34,
+      "source": -0.34013605442176004,
+      "abs_difference_pp": 0.00013605442176001237
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.85,
+      "source": -0.8503401360544199,
+      "abs_difference_pp": 0.0003401360544199594
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.15,
+      "source": 0.14584851797862,
+      "abs_difference_pp": 0.004151482021379993
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 75.61,
+      "source": 75.6073858114675,
+      "abs_difference_pp": 0.0026141885325046132
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 65.15,
+      "source": 65.145473574045,
+      "abs_difference_pp": 0.00452642595500663
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 83.96,
+      "source": 83.9615221088435,
+      "abs_difference_pp": 0.0015221088435026786
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 3.77,
+      "source": 3.76579203109815,
+      "abs_difference_pp": 0.0042079689018499344
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 2.62,
+      "source": 2.62390670553936,
+      "abs_difference_pp": 0.003906705539360011
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 5.05,
+      "source": 5.0534499514091396,
+      "abs_difference_pp": 0.0034499514091397288
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.07,
+      "source": -0.07288629737609,
+      "abs_difference_pp": 0.0028862973760899885
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -0.63,
+      "source": -0.62794348508634,
+      "abs_difference_pp": 0.0020565149136599903
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.43,
+      "source": 0.42517006802720997,
+      "abs_difference_pp": 0.004829931972790025
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Estimate",
+      "published": 74.56,
+      "source": 74.56268221574341,
+      "abs_difference_pp": 0.002682215743405436
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Lower",
+      "published": 63.61,
+      "source": 63.605442176870795,
+      "abs_difference_pp": 0.004557823129204053
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Reference accuracy (%)",
+      "component": "Upper",
+      "published": 83.07,
+      "source": 83.0660835762877,
+      "abs_difference_pp": 0.003916423712297501
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Estimate",
+      "published": 4.25,
+      "source": 4.25170068027211,
+      "abs_difference_pp": 0.0017006802721102332
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Lower",
+      "published": 3.3,
+      "source": 3.2966624149659904,
+      "abs_difference_pp": 0.0033375850340093827
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Q20 switched (%)",
+      "component": "Upper",
+      "published": 5.15,
+      "source": 5.1547619047619,
+      "abs_difference_pp": 0.004761904761899416
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Estimate",
+      "published": -0.22,
+      "source": -0.21865889212828002,
+      "abs_difference_pp": 0.001341107871719982
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Lower",
+      "published": -1.28,
+      "source": -1.28205128205128,
+      "abs_difference_pp": 0.0020512820512799124
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "column": "Accuracy change (pp)",
+      "component": "Upper",
+      "published": 0.91,
+      "source": 0.9141156462585001,
+      "abs_difference_pp": 0.0041156462585000275
+    }
+  ],
+  "source_sha256": {
+    "outputs/OCTDL_Journal_of_Medical_Systems_20261117/table2_jpeg_q20.csv": "e9774f63b0f3b0c694b0f0398247663dbb850d64ca34ee891bd435078f2ec3ca",
+    "outputs/OCTDL_Paper1_Finalization/analysis/results/master_full_20261117_080032_918/summary_ci.csv": "44556f4845f91fb1b482901cbe1064183b5744ee437f5a943b286644403f7009",
+    "outputs/OCTDL_Paper1_Finalization/analysis/results/master_full_20261117_080032_918/cohort_model_registry.csv": "856b36e02ee48cd85c75d803c50af6762cb3e06a019194891c0dc60ea2df728d"
+  }
+}

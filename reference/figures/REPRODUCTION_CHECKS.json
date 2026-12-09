@@ -1,0 +1,30 @@
+{
+  "state": "passed",
+  "relocation_from_unrelated_cwd": true,
+  "relocation_figure_count": 9,
+  "modified_input_detected": true,
+  "fresh_master_numeric_values_checked": 3468,
+  "maximum_fresh_master_difference": 1.4210854715202004e-14,
+  "visual_review": {
+    "all_nine_main_figures_inspected": true,
+    "workflow_footer_and_GradCAM_headers_corrected_and_reinspected": true,
+    "additional_codec_curves": "same renderer; indexed, not all individually inspected"
+  },
+  "validation_environment": {
+    "python": "3.11.16",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6"
+  },
+  "matlab_runtime_tested_in_this_package": false,
+  "new_training": false,
+  "new_model_inference": false,
+  "new_encoding": false,
+  "new_gradcam_maps": false,
+  "limitations": [
+    "Figure layouts are data-equivalent, not byte-identical to MATLAB source artwork.",
+    "The relocated figure-only run uses saved numerical inputs; the separate fresh-master run checked regenerated plotting joins against references.",
+    "Recomputed Grad-CAM requires separate MATLAB stage and checkpoints."
+  ],
+  "numeric_join_scope": "Existing full-master saved statistical exports compared with the archived plotting CSVs; this check did not itself recompute bootstrap statistics."
+}

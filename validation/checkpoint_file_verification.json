@@ -1,0 +1,9 @@
+{
+  "State": "passed",
+  "CheckpointFiles": 24,
+  "RegistrySHA256": "e35671896986372273af26fa8af29d7990ea68160049dd08f1a68ac97bb058a0",
+  "Method": "SHA-256 comparison against existing fitted study checkpoint files.",
+  "WeightsIncluded": false,
+  "NetworksLoaded": false,
+  "NewInference": false
+}

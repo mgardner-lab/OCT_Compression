@@ -1,0 +1,58 @@
+Independent package audit
+7 December 2026
+
+Verified source results
+
+The published JPEG quality-20 table contains 16 task/architecture rows and
+144 displayed numerical values. Every displayed estimate and interval bound
+matches the corresponding completed master-analysis export after rounding
+to two decimal places. The largest difference before rounding is
+0.0049864498645 percentage points. The registry contains 48 task/seed entries
+from 24 fitted networks. This check compares saved exports; it does not
+independently regenerate all bootstrap intervals from raw scores.
+
+The core cohorts are OCTDL, Kermany native four-class, and the uniform-
+preprocessing OLIVES replication. Earlier adapted binary Kermany outputs,
+mixed-preprocessing OLIVES outputs, and adaptive-compression development
+cohorts are not independent experiments for this paper and should not enter
+the public package's default analysis.
+
+Required scientific inputs
+
+Standalone statistical reproduction requires the complete saved class-score
+arrays, their exact class and condition order, truth and group identifiers,
+frozen biomarker thresholds, and saved bootstrap group counts in the same
+group order. The original one-scan selection and unique-pixel masks must be
+preserved; independently redrawing a seed in another language does not
+guarantee the same selected scans. Rates, byte counts, and baseline carrier
+metadata are needed for storage and codec comparisons. Paired switch flags
+alone cannot regenerate AUROC or Brier-score endpoints.
+
+Source images and trained checkpoints are additional inputs for fresh
+inference, encoding, and Grad-CAM. A package containing saved scores can
+reproduce statistical results without those files, but must not describe
+that as a new end-to-end image inference validation. New training is also
+not guaranteed to produce bitwise identical checkpoints across releases or
+hardware, even with fixed seeds.
+
+Distribution and reporting
+
+Public dataset access does not automatically license every derivative or
+pretrained model for redistribution. Original images and MathWorks model
+weights should remain external unless their applicable terms are checked.
+Do not assign a permissive license to third-party data or weights by placing
+them inside a code archive. The author should select a license for original
+study code and retain source attribution and applicable third-party notices.
+
+Remove private runtime paths from public code and example configuration.
+Keep scientific provenance, executed-check scope, source hashes, and the
+distinction between exact historical reproduction and fresh reruns. A
+professional code style does not change the factual provenance of the work.
+
+Executed package checks
+
+The final machine-readable validation/audit_*.json receipts identify the
+checks actually run. tests/test_portability.py checks public runtime files,
+the 48-entry/24-fit registry, safe array loading, absence of external
+symlinks, and command-line help after relocation to a folder containing
+spaces. Additional numerical and MATLAB checks are reported separately.

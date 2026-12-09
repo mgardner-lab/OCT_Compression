@@ -1,0 +1,16 @@
+{
+  "State": "passed",
+  "TestsRun": 12,
+  "Failures": 0,
+  "Errors": 0,
+  "ElapsedSeconds": 1.5282713749911636,
+  "Python": "3.11.16",
+  "Scope": "Final release tests, including independent direct-score Q20 regression, portability, and numerical examples.",
+  "NewTraining": false,
+  "NewInference": false,
+  "FileHashes": {
+    "tests/test_portability.py": "729b49fa005cac4f732619a3e0e26422f2928ffe883d27379d1f8877f64c6f0a",
+    "tests/test_statistics.py": "d21d52a75bc071644accf46668923565cb13b5e0a8954b2ee35a4ee82a9ebaae",
+    "reproduce.py": "3c62ce1245c5c400d8b82367e2ca5d3391c1af32ffee8c5d4e34ddcd494789a7"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "State": "passed",
+  "Mode": "smoke",
+  "Python": "3.11.16",
+  "VerifiedReleaseFiles": 267,
+  "NewTraining": false,
+  "NewInference": false,
+  "NewEncoding": false,
+  "Scope": "Numerical identities, data integrity, saved-result regressions, and portable entrypoints; no models run.",
+  "ElapsedSeconds": 1.417,
+  "ExecutionLocation": "Clean ZIP extraction in a path containing spaces; unrelated working directory.",
+  "CandidateArchiveSHA256": "e8e0acf15756f55985aab4163d1abe5dd38c361ae175c2e40105ee082ee04546"
+}

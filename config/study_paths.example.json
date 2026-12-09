@@ -1,0 +1,9 @@
+{
+  "paths": {
+    "octdl_images": "",
+    "kermany_images": "",
+    "olives_images": "",
+    "checkpoint_root": "",
+    "output_root": "results"
+  }
+}

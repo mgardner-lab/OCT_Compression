@@ -1,0 +1,49 @@
+{
+  "state": "passed",
+  "scope": "Initial packaging audit: source master count matrices differed from the initially selected codec-analysis count stream. Recomputing all16 Q20 scan-switch and accuracy-change point/CI triples with the master counts reproduced Figure6. The package subsequently separates primary and codec streams; tests/test_portability.py verifies both exact count-array hashes.",
+  "date": "2026-12-07",
+  "comparisons": [
+    {
+      "dataset": "OCTDL",
+      "shape": [
+        2000,
+        119
+      ],
+      "master_count_array_sha256": "d2dd386af5722792dfaf564713eb0989ea2063874a179f300cacb29d79bf97fb",
+      "package_count_array_sha256": "7859e711e072189d0009c2b4fa70fe6d15a6f2eb03848db891b30d306e8918b1",
+      "same_as_initial_package_counts": false
+    },
+    {
+      "dataset": "Kermany_native4",
+      "shape": [
+        2000,
+        167
+      ],
+      "master_count_array_sha256": "32eeb1c0a076c3c009db92ec3dcd328fa0279c1c2a17afb5c178739131eea167",
+      "package_count_array_sha256": "c4b2e7bf2a8931914b24a448413551f74b09f431649c9e5bc1dac05eceb31e8e",
+      "same_as_initial_package_counts": false
+    },
+    {
+      "dataset": "OLIVES_replication",
+      "shape": [
+        2000,
+        13
+      ],
+      "master_count_array_sha256": "6104fd692a8dd7ea79c2602b9372536ee25ad8512217e7e960891c6ba2daac4c",
+      "package_count_array_sha256": "dab66825d009034348d2e206e3a20bc4610876cb14b248e91a861dabf77f38cc",
+      "same_as_initial_package_counts": false
+    }
+  ],
+  "correct_master_counts_reproduce_figure6": true,
+  "new_training": false,
+  "new_inference": false,
+  "package_input_mutated": false,
+  "source": "outputs/OCTDL_Paper1_Finalization/analysis/results/master_full_20261117_080032_918/cluster_draws.mat",
+  "source_sha256": "f4eb6b5172cae15d031ded7c6ce25679e4c4fc857204495bab6e87f596012984",
+  "resolution": "Primary bootstrap_draws uses exact original master counts; codec_bootstrap_draws separately retains the additional codec analysis count stream. Both exact streams and all published Table2 values are checked by tests/test_portability.py.",
+  "resolved": true,
+  "current_files": {
+    "bootstrap_draws.npz": "f4f0ea98a6a73d4b1c1d3840bb0c5c8a7ab7e003bae3031959dbeeb3edbb51fc",
+    "codec_bootstrap_draws.npz": "3829cefb0947ee4dd6876780476ced4c768c38b24af7d91eb9ce86991831372d"
+  }
+}

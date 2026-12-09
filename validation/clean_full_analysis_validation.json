@@ -1,0 +1,17 @@
+{
+  "State": "passed",
+  "Mode": "full",
+  "Entries": 48,
+  "Fits": 24,
+  "BootstrapDraws": 2000,
+  "SummaryRows": 83664,
+  "TruthRows": 53424,
+  "DirectionCIRows": 40768,
+  "PointEstimatesVerified": true,
+  "ConfidenceIntervalsVerified": true,
+  "MaxReferenceDifference": 3.979039320256561e-13,
+  "NewInference": false,
+  "NewTraining": false,
+  "NewEncoding": false,
+  "Inference": "Paired linked-group bootstrap conditional on the fixed fitted models; exploratory pointwise intervals."
+}

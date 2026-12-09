@@ -1,0 +1,12 @@
+Table,Column,MaxAbsoluteDifference,Passed
+pooled_paired_codec_contrasts.csv,JPEG,2.842170943040401e-14,True
+pooled_paired_codec_contrasts.csv,JPEG2000,5.684341886080802e-14,True
+pooled_paired_codec_contrasts.csv,DifferenceJP2MinusJPEG_PP,5.684341886080802e-14,True
+pooled_paired_codec_contrasts.csv,LowerPointwise95CI_PP,4.113376306236205e-14,True
+pooled_paired_codec_contrasts.csv,UpperPointwise95CI_PP,2.8504976157250894e-14,True
+pooled_paired_codec_contrasts.csv,LowerSimultaneous95CI_PP,1.5010215292932116e-13,True
+pooled_paired_codec_contrasts.csv,UpperSimultaneous95CI_PP,1.5106665918196427e-13,True
+observed_model_mean_ci.csv,MeanBPP,8.43769498715119e-15,True
+observed_model_mean_ci.csv,MeanPct,5.684341886080802e-14,True
+observed_model_mean_ci.csv,LowerCIPct,5.684341886080802e-14,True
+observed_model_mean_ci.csv,UpperCIPct,7.105427357601002e-14,True

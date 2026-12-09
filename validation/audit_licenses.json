@@ -1,0 +1,44 @@
+{
+  "checked_date": "2026-12-07",
+  "scope": "Primary dataset landing-page metadata and distribution inventory, not an independent legal determination.",
+  "dataset_records": [
+    {
+      "dataset": "OCTDL",
+      "version": "4",
+      "url": "https://data.mendeley.com/datasets/sncdhf53xc/4",
+      "doi": "10.17632/sncdhf53xc.4",
+      "listed_license": "CC BY 4.0",
+      "attribution": "Mikhail Kulyabin and colleagues"
+    },
+    {
+      "dataset": "Kermany",
+      "version": "3",
+      "url": "https://data.mendeley.com/datasets/rscbjbr9sj/3",
+      "doi": "10.17632/rscbjbr9sj.3",
+      "listed_license": "CC BY 4.0",
+      "description_restriction": "The record description says the repository is made available for use in research only.",
+      "attribution": "Daniel Kermany, Kang Zhang, Michael Goldbaum; cite the associated 2018 Cell paper as requested by the record."
+    },
+    {
+      "dataset": "OLIVES",
+      "version": "v2",
+      "url": "https://zenodo.org/records/7105232",
+      "doi": "10.5281/zenodo.7105232",
+      "listed_license": "Creative Commons Attribution 4.0 International",
+      "attribution": "Mohit Prabhushankar, Kiran Kokilepersaud, Yash-yee Logan, Stephanie Trejo Corona, Ghassan AlRegib, Charles Wykoff"
+    }
+  ],
+  "derived_panel_requirements": [
+    "Retain dataset author attribution and version-specific record links.",
+    "Describe decoding/reconstruction, compression, cropping, resizing, and heatmap overlays where applied.",
+    "A code license does not replace the original dataset license."
+  ],
+  "model_weights": {
+    "redistribution_terms_verified": false,
+    "recommended_distribution": "Exclude pretrained and trained network weights; provide the applicable vendor installation and external checkpoint instructions."
+  },
+  "study_code": {
+    "upstream_license_found_in_examined_local_study_sources": false,
+    "recommendation": "The author should select and verify an original-code license. Do not silently license third-party images or MathWorks components as original study code."
+  }
+}

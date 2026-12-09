@@ -1,0 +1,13 @@
+{
+  "State": "passed",
+  "Mode": "full",
+  "BootstrapDraws": 2000,
+  "FamilySize": 108,
+  "CurveRows": 182,
+  "MaximumStandardizedDeviationCritical95": 3.3674007371717867,
+  "ConfidenceIntervalsVerified": true,
+  "MaxReferenceDifference": 1.5106665918196427e-13,
+  "DrawStream": "data/codec_bootstrap_draws.npz (separate from the main-analysis stream)",
+  "Adjustment": "Approximate simultaneous maximum absolute standardized bootstrap-deviation intervals; fixed contrast bootstrap SD.",
+  "Scope": "Exploratory, fixed fitted architectures, interpolated cohort-mean rates; no universal codec-superiority inference."
+}

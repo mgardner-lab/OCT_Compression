@@ -1,0 +1,784 @@
+{
+  "state": "passed",
+  "date": "2026-12-07",
+  "scope": "All48 public NPZ and MATLAB v5 class-score tensors compared directly with the completed master canonical HDF5 array references. No analysis-module imports, inference, models, or source images used.",
+  "entries": 48,
+  "public_array_comparisons": 96,
+  "dtype": "float64",
+  "maximum_absolute_difference": 0.0,
+  "source": "outputs/OCTDL_Paper1_Finalization/analysis/results/master_full_20261117_080032_918/canonical_scores.mat",
+  "source_sha256": "85bda80075d08881cca22b539e8608581b8209dd09424d4d954271c5d09df971",
+  "new_training": false,
+  "new_inference": false,
+  "matlab_runtime_executed": false,
+  "checks": [
+    {
+      "entry": 1,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "seed": 11,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "c44d1a5c43deb67ca64d98e885f77eca3aecc23ba7763b594d94a21942fba25b"
+    },
+    {
+      "entry": 2,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "seed": 22,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "026af58eae8e14c38c48057a91922301e415f905ed18c94bb32fa812dadbd710"
+    },
+    {
+      "entry": 3,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "mobilenetv2",
+      "seed": 33,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "47eccff18533c2236c0b5464d134316ea2c11c37ed8a22d3a1dd9e111b9a0cb5"
+    },
+    {
+      "entry": 4,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "57254334a53bc7751339373974d25712637b7ebb7a9eb610c241a0e3b80e9dfb"
+    },
+    {
+      "entry": 5,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "21335462236d5504ed2f03bcbbd383a883b2ab42bbbe52a11a822667b82ec082"
+    },
+    {
+      "entry": 6,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "d7cb93340a2615a458876945dd9013738015d27269916cf13951317ba750918e"
+    },
+    {
+      "entry": 7,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "6bc51c9105b2f2f7b254fb635a5d50c61e8b9cb87bc21410b32cf4c1c6f9b9b5"
+    },
+    {
+      "entry": 8,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "916090b45425b4f07b9ded83d69a16eeaa9276619c4cdde7dddd2289f0e4600b"
+    },
+    {
+      "entry": 9,
+      "dataset": "OCTDL",
+      "task": "seven_class",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        324,
+        7,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "46c191fb8b8fd56c2cfcd967c7dff8cf2e3f15537a03aead79fb68a3490f1133"
+    },
+    {
+      "entry": 10,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "8a8c1ad7ecddfbb0fd0151c761c14607d6a3bd092dc81e59f3ed36982dc8ab66"
+    },
+    {
+      "entry": 11,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "53180581bdee684c73bef9e396644e7aa910373e64ed65032050749879886643"
+    },
+    {
+      "entry": 12,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "93a03f80da9f2575a2c8e6f4269ec033fce2cc9f5908a5060b9b7a79b5739b34"
+    },
+    {
+      "entry": 13,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "b9f99ad80c4784b7f936417d42be79e35cbd9f0315652b3bd0a62468f7d2c31f"
+    },
+    {
+      "entry": 14,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "3df3a689396cc5a1b3109f50b1ab61fd32e311072fd98a3b9ee55111ec851078"
+    },
+    {
+      "entry": 15,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "931e6c951d8611ede3a2603fe16b535300c4831339ec51ae7a4ac572931ce6e2"
+    },
+    {
+      "entry": 16,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "seed": 11,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "77e6012117f5c00eb26db1f85279b9f0df82508848d9cf753aee923ad3b5d4cc"
+    },
+    {
+      "entry": 17,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "seed": 22,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "33b78195435530e122f4c42cbd40d1db62cbcf28289a358b8d96feef796010d8"
+    },
+    {
+      "entry": 18,
+      "dataset": "Kermany_native4",
+      "task": "native_four_class",
+      "model": "mobilenetv2",
+      "seed": 33,
+      "shape": [
+        861,
+        4,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "59b157eb0c1b0d4fa515ea4a8f609e369c1686a3167ea567e9560e2800923ceb"
+    },
+    {
+      "entry": 19,
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "a9a3b3f0078316f9c87ae4f33ee1b6a3e7ad9bd92336284249644e7180b11a6e"
+    },
+    {
+      "entry": 20,
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "30d549d5d55261e0f915548168ace84b52e652e8629110421d4d5376510eef26"
+    },
+    {
+      "entry": 21,
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "d7b0abe956cc0f29b0b9a07d5a286933ffe26bf85aff1100085e4c29a7119019"
+    },
+    {
+      "entry": 22,
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "6772e8aeb404e9a0cba3bb8be20309422d7aa746bcddbec9ed809d7c502d2347"
+    },
+    {
+      "entry": 23,
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "38547e99f70c81bca382f4d2ab3afd0de54b887b86afd7beae8af5659ab3d764"
+    },
+    {
+      "entry": 24,
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "60e4fe8b1da564b3c1d6207ed4839f6e1e0f836d0ac4f06129bebf4c782a1f59"
+    },
+    {
+      "entry": 25,
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "ad8b3755fb73817e69f1fe79aa50921f064051aec4673941de8e532910a83043"
+    },
+    {
+      "entry": 26,
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "d35bb5816c5a11bf2380ea370c8fc0aa5e812d7d7e954ab3110f136d21a0bb39"
+    },
+    {
+      "entry": 27,
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "bb33aaf94278a2ad3e0d3302b7e15b6d14f07184d080dd47b2588e08e94a6743"
+    },
+    {
+      "entry": 28,
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "37fec73918ed44027888e0938bae0f1a987c4d9a43ffd8753a2666cc8fad3378"
+    },
+    {
+      "entry": 29,
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "4202dd50ab0884fa09cd6129e64c29a8a290b3d84b0ee955b38a6f64c0b08a64"
+    },
+    {
+      "entry": 30,
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "8256ed0bee4237135fa7d8b4eb598813af76c2507291a367ac28a08efa466142"
+    },
+    {
+      "entry": 31,
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "7ad2a8516387bc23f01e1fa430409c222632dc5c80b5a3ebec95c75ddf37a14b"
+    },
+    {
+      "entry": 32,
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "2d618a5430f219a439ca51118efe7c38fbda868ee98a5f10eab7c7f93b1d2c25"
+    },
+    {
+      "entry": 33,
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet18",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "b105867ec4a8f0dd1f9bfc06e3519959abd25da736efe932469842fa058d8ae3"
+    },
+    {
+      "entry": 34,
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "869495f2a190f9fd7014d7fd4cde8a2592b0116fb5e4a666ee4b24bd66fe2a56"
+    },
+    {
+      "entry": 35,
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "88c36c5ebed8fd8cc67f7468c114de4df413b9379b0356f8af16f5777d789d3d"
+    },
+    {
+      "entry": 36,
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "0efa4671d5f4942434a335dd08c72157c9a87abfc781dc085022a908ec824dc5"
+    },
+    {
+      "entry": 37,
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "3cddf58375fdf375f447c1cb0b6db20ae96314ba37b9c1e8173c1b0d65e6ef14"
+    },
+    {
+      "entry": 38,
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "seed": 11,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "20ffd8944725dd39b4cadaab56a540d6f2185045a4dbf4e13d3a870392d20722"
+    },
+    {
+      "entry": 39,
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "8e754a1197358fa9c45180efe90b536663f688196e025a43cb6bba76aa6f2e96"
+    },
+    {
+      "entry": 40,
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "bd6733b77f9b43bcae5a29cd9bbc70a47ea8c8989cb2fe2580fa75d110af5cc0"
+    },
+    {
+      "entry": 41,
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "d7dd8a0b1c2d737fd5cc047a14562ce518810d069ccaf9f14be50ef1178e8394"
+    },
+    {
+      "entry": 42,
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "06e32509790992e0391056797b20dcf0e1f0f61d68083994fea2c732fc833423"
+    },
+    {
+      "entry": 43,
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "seed": 22,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "14a037b2bfa178424ae82020c6d71def777dbb20ef65bf9537b3177df892a64f"
+    },
+    {
+      "entry": 44,
+      "dataset": "OLIVES_replication",
+      "task": "ir_hrf",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "654098aa692fce06ea9561b7bcfe8801ff2f3424707ef9abc36db183f4be0ed8"
+    },
+    {
+      "entry": 45,
+      "dataset": "OLIVES_replication",
+      "task": "partially_attached_vitreous_face",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "0d09f08784edcf2a852ff573a1fb2b3b72c3d6ce1ccff1a565e18b619c283b4b"
+    },
+    {
+      "entry": 46,
+      "dataset": "OLIVES_replication",
+      "task": "fully_attached_vitreous_face",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "6631a3f3493c935a4eb5e4c3fe305f08b3cd5cb35cab3fe370bcb52f8a78d6ea"
+    },
+    {
+      "entry": 47,
+      "dataset": "OLIVES_replication",
+      "task": "drt_me",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "8d007082f41d0afd4789d3dbe42f6753273a33530e3933c84f594fffd224fca5"
+    },
+    {
+      "entry": 48,
+      "dataset": "OLIVES_replication",
+      "task": "fluid_irf",
+      "model": "resnet50",
+      "seed": 33,
+      "shape": [
+        1372,
+        2,
+        14
+      ],
+      "numpy_identical": true,
+      "matlab_identical": true,
+      "dtype": "float64",
+      "array_sha256": "617f26f711857dcdf8b7f44207d59db29c07a4d9d607f6be09ff9eee464af145"
+    }
+  ]
+}
